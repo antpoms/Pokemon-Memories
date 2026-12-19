@@ -803,6 +803,35 @@ Pokemon = MISDREAVUS,5
     IV = 31,31,31,31,31,31
     EV = 0,252,0,252,252,0
 #-------------------------------
+[STEVE,Steve,0]
+LoseText = Félicitations ! Nous avons une gagnante !
+Pokemon = MEOWTH,3
+    Form = 1
+Pokemon = CUFANT,3
+Pokemon = GIMMIGHOUL,5
+#-------------------------------
+[STEVE,Steve,10]
+LoseText = Félicitations ! Nous avons une gagnante !
+Pokemon = MEOWTH,3
+    Form = 1
+    Moves = FAKEOUT,BITE,TRAILBLAZE,AERIALACE
+    AbilityIndex = 1
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CUFANT,3
+    Moves = BULLDOZE,METALCLAW,STEALTHROCK,BODYPRESS
+    AbilityIndex = 0
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = GIMMIGHOUL,5
+    Moves = HEX,CONFUSERAY,NASTYPLOT
+    AbilityIndex = 2
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+#-------------------------------
 [STEVE,Steve,1]
 LoseText = Fuck, j'ai fail le training.
 Pokemon = MEOWTH,3
@@ -2091,3 +2120,171 @@ Pokemon = CONKELDURR,5
     IV = 31,31,31,31,31,31
     EV = 252,252,0,0,4,0
     DynamaxLv = 10
+#-------------------------------
+[SBCMEMBERS,Pierre-Louis & Charles-Henri,1]
+LoseText = Diantre ! Nous avons perdu !
+Pokemon = LITTEN,3
+Pokemon = FOONGUS,3
+Pokemon = PAWNIARD,3
+Pokemon = SNEASEL,3
+    Form = 1
+Pokemon = GIBLE,5
+Pokemon = CLEFAIRY,5
+#-------------------------------
+[SBCMEMBERS,Pierre-Louis & Charles-Henri,11]
+LoseText = Diantre ! Nous avons perdu !
+Pokemon = LITTEN,3
+    Moves = FAKEOUT,PARTINGSHOT,KNOCKOFF,FIREFANG
+    AbilityIndex = 2
+    Nature = CAREFUL
+    IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,0,252
+Pokemon = FOONGUS,3
+    Moves = SPORE,RAGEPOWDER,POLLENPUFF,PROTECT
+    AbilityIndex = 1
+    Nature = CALM
+    IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
+Pokemon = PAWNIARD,3
+    Moves = METALCLAW,NIGHTSLASH,SWORDSDANCE,SUCKERPUNCH
+    AbilityIndex = 0
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = SNEASEL,3
+    Form = 1
+    Moves = ROCKSMASH,POISONJAB,FAKEOUT,FEINT
+    AbilityIndex = 0
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = GIBLE,5
+    Moves = DRAGONCLAW,BULLDOZE,METALCLAW,SWORDSDANCE
+    AbilityIndex = 2
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CLEFAIRY,5
+    Moves = DRAININGKISS,FOLLOWME,HELPINGHAND,PROTECT
+    AbilityIndex = 2
+    Nature = RELAXED
+    IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,4]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = CYNDAQUIL,3
+Pokemon = CHIKORITA,3
+Pokemon = CHEWTLE,3
+Pokemon = MAGNEMITE,5
+    Moves = THUNDERSHOCK,TACKLE,SCREECH
+    AbilityIndex = 0
+    Item = ELECTRIUMZ
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,14]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = CYNDAQUIL,3
+    Moves = FLAMETHROWER,SHADOWBALL,OVERHEAT,SOLARBEAM
+    AbilityIndex = 2
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CHIKORITA,3
+    Moves = GIGADRAIN,DAZZLINGGLEAM,DRAININGKISS,LIGHTSCREEN
+    AbilityIndex = 2
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CHEWTLE,3
+    Moves = LIQUIDATION,ROCKSLIDE,CRUNCH,EARTHQUAKE
+    AbilityIndex = 0
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = MAGNEMITE,5
+    Moves = THUNDERBOLT,FLASHCANNON,BODYPRESS,THUNDERWAVE
+    AbilityIndex = 1
+    Item = ELECTRIUMZ
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,5]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = CHIKORITA,3
+Pokemon = TOTODILE,3
+Pokemon = CHARCADET,3
+Pokemon = MAGNEMITE,5
+    AbilityIndex = 0
+    Item = ELECTRIUMZ
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,15]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = CHIKORITA,3
+    Moves = GIGADRAIN,DAZZLINGGLEAM,DRAININGKISS,LIGHTSCREEN
+    AbilityIndex = 2
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = TOTODILE,3
+    Moves = LIQUIDATION,DRAGONCLAW,CRUNCH,ICEFANG
+    AbilityIndex = 2
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CHARCADET,3
+    Moves = LAVAPLUME,PSYSHOCK,ENERGYBALL,CALMMIND
+    AbilityIndex = 0
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = MAGNEMITE,5
+    Moves = THUNDERBOLT,FLASHCANNON,BODYPRESS,THUNDERWAVE
+    AbilityIndex = 1
+    Item = ELECTRIUMZ
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,6]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = TOTODILE,3
+Pokemon = CYNDAQUIL,3
+Pokemon = BUDEW,3
+Pokemon = MAGNEMITE,5
+    AbilityIndex = 0
+    Item = ELECTRIUMZ
+#-------------------------------
+[POKEMONTRAINER_Raya,Raya,16]
+Items = ZPOWERRING
+LoseText = Ok. On va le faire.
+Pokemon = TOTODILE,3
+    Moves = LIQUIDATION,DRAGONCLAW,CRUNCH,ICEFANG
+    AbilityIndex = 2
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = CYNDAQUIL,3
+    Moves = FLAMETHROWER,SHADOWBALL,OVERHEAT,SOLARBEAM
+    AbilityIndex = 2
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = BUDEW,3
+    Moves = ENERGYBALL,SLUDGEWAVE,DAZZLINGGLEAM,SLEEPPOWDER
+    AbilityIndex = 1
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0
+Pokemon = MAGNEMITE,5
+    Moves = THUNDERBOLT,FLASHCANNON,BODYPRESS,THUNDERWAVE
+    AbilityIndex = 1
+    Item = ELECTRIUMZ
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,252,0

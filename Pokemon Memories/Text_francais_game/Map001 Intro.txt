@@ -4,6 +4,12 @@
 [Map001]
 Voulez-vous jouer en mode normal ou difficile ?
 Voulez-vous jouer en mode normal ou difficile ?
+Le mode normal une difficulté similaire aux jeux principaux.
+Le mode normal une difficulté similaire aux jeux principaux.
+Le mode difficile rajoute une meilleur IA et des sets avancés pour la plupart des dresseurs.
+Le mode difficile rajoute une meilleur IA et des sets avancés pour la plupart des dresseurs.
+Il est déconseillé de jouer en mode difficile pour une première partie, sauf si vous êtes en recherche de challenge.
+Il est déconseillé de jouer en mode difficile pour une première partie, sauf si vous êtes en recherche de challenge.
 Le jeu est encore en cours de développement. N'hésitez pas à sauvegarder régulièrement.
 Le jeu est encore en cours de développement. N'hésitez pas à sauvegarder régulièrement.
 \rBonjour. Je vous attendais.
@@ -19,7 +25,7 @@ Le jeu est encore en cours de développement. N'hésitez pas à sauvegarder rég
 \rLa diversité présente dans la nature me fascine.
 \rLa diversité présente dans la nature me fascine.
 \rC'est pour essayer de la préserver que je me lève tout les matins.
-\rC'est pour essayer de la préserver que je me lève tout les matins. 
+\rC'est pour essayer de la préserver que je me lève tout les matins.
 \rBref, assez parlé de moi.
 \rBref, assez parlé de moi.
 \rC'est laquelle ta photo ?
@@ -44,6 +50,8 @@ Normal
 Normal
 Difficile
 Difficile
+Info
+Info
 Gauche
 Gauche
 Droite

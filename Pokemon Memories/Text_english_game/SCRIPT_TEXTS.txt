@@ -2794,3 +2794,27 @@ Hard
 Hard
 Choose your difficulty setting.
 Choose your difficulty setting.
+Level {1} for {2} is not a valid level as it goes {3}. The level has been reset to {4}
+Level {1} for {2} is not a valid level as it goes {3}. The level has been reset to {4}
+{1} got a reduced {2} Exp. Points!
+{1} got a reduced {2} Exp. Points!
+{1} refuses to eat the {2}.
+{1} refuses to eat the {2}.
+{1} gained {2} level(s) from {3} Rare Candies!
+{1} gained {2} level(s) from {3} Rare Candies!
+Current Lvl Cap: {1}
+Current Lvl Cap: {1}
+D: Auto Heal
+D: Auto Heal
+Item Pickup
+Item Pickup
+Default
+Default
+Instant
+Instant
+Choose whether a message should appear when picking up items.
+Choose whether a message should appear when picking up items.
+Berry Harvest
+Berry Harvest
+Choose whether a message should appear when harvesting berries.
+Choose whether a message should appear when harvesting berries.

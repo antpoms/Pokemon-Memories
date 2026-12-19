@@ -1,0 +1,24 @@
+﻿# To localize this text for a particular language, please
+# translate every second line of this file.
+#-------------------------------
+[Map092]
+\f[onix]...
+\f[onix]...
+Onix admire votre combativité.
+Onix admires your fighting spirit.
+Il décide de vous rejoindre.
+It decides to join you.
+\bMIA: Ok la team.
+\bMIA: Okay team.
+\bMIA: C'est l'heure du-
+\bMIA: It's time for-
+\bMIA: ...
+\bMIA: ...
+\bMIA: Désolé. Je... crois pas que je vais pouvoir le faire aujourd'hui.
+\bMIA: Sorry. I... don't think I'm going to be able to do it today.
+\bMIA: Ça m'énerve. Je vois bien qu'elle va pas bien, mais quand elle est triste elle se renferme toujours sur elle-même.
+\bMIA: It pisses me off. I can tell she's not doing well, but when she's sad she always shuts herself away.
+\bMIA: Ça serait tellement plus simple si on pouvait juste en parler...
+\bMIA: It would be so much easier if we could just talk about it...
+Le potentiel de vos Pokémon a été maximisé.
+Your Pokémon's potential has been maximized.

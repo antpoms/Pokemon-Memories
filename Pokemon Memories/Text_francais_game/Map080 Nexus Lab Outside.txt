@@ -10,6 +10,20 @@ Le Pokémon voit la colère dans votre regard.
 Le Pokémon voit la colère dans votre regard.
 Il décide de vous rejoindre.
 Il décide de vous rejoindre.
+\bMon bracelet Dynamax... il brille ?
+\bMon bracelet Dynamax... il brille ?
+\bÉtrange... Je ne pensais que ce n'était possible qu'à Galar...
+\bÉtrange... Je ne pensais que ce n'était possible qu'à Galar...
+\bToi. Ça te tente un match amical ?
+\bToi. Ça te tente un match amical ?
+\bJe ne suis pas digne des enseignements de maître Mustar...
+\bJe ne suis pas digne des enseignements de maître Mustar...
+\bTiens. Tu sauras mieux t'occuper de ce Pokémon que moi.
+\bTiens. Tu sauras mieux t'occuper de ce Pokémon que moi.
+\bJe pensais que la spécialité du coin, c'était la méga-évolution...
+\bJe pensais que la spécialité du coin, c'était la méga-évolution...
+\bToi aussi, tu n'es pas de la région ?
+\bToi aussi, tu n'es pas de la région ?
 \bMIA: Ok la team.
 \bMIA: Ok la team.
 \bMIA: C'est l'heure du-
@@ -42,3 +56,25 @@ Vous avez ramassé assez de bois.
 \bC'est pour votre bien.
 La porte est verouillée.
 La porte est verouillée.
+\rRAYA: La police internationale m'a contacté en octobre à propos de Nexus.
+\rRAYA: La police internationale m'a contacté en octobre à propos de Nexus.
+\rRAYA: Ils enquêtent sur le projet ARK, et ont besoin de moi pour obtenir plus d'informations.
+\rRAYA: Ils enquêtent sur le projet ARK, et ont besoin de moi pour obtenir plus d'informations.
+\rRAYA: On ne sait pas en quoi consiste le projet, mais on en sait assez pour savoir que ça implique des expériences sur des humains et des Pokémon.
+\rRAYA: On ne sait pas en quoi consiste le projet, mais on en sait assez pour savoir que ça implique des expériences sur des humains et des Pokémon.
+\rRAYA: Et qu'elles ont commencé ici.
+\rRAYA: Et qu'elles ont commencé ici.
+\rRAYA: ...
+\rRAYA: ...
+\rRAYA: Tu es prête ?
+\rRAYA: Tu es prête ?
+\bMIA: Prête.
+\bMIA: Prête.
+\rRAYA: Alors c'est parti.
+\rRAYA: Alors c'est parti.
+Raya utilise son badge Nexus.
+Raya utilise son badge Nexus.
+Oui
+Oui
+Non
+Non

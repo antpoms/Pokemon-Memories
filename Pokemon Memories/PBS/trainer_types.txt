@@ -611,3 +611,12 @@ BaseMoney = 50
 SkillLevel = 100
 BattleBGM = Battle Ace Trainer
 ShadowXY = 0,-7
+#-------------------------------
+[SBCMEMBERS]
+Name = SBC Members
+Gender = Unknown
+BaseMoney = 60
+SkillLevel = 100
+BattleBGM = Battle SBC
+ShadowXY = 0,-4
+

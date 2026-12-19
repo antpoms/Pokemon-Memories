@@ -290,6 +290,68 @@ You can teach your Pokémon new moves.
 \bGAB: GG.
 \bGAB: Tiens, prends ça.
 \bGAB: Here, take this.
+\b???: Tu entends ça Pierre-Louis ?? Un simularbre avec plénitude !? Je me gausse.
+\b???: Do you hear that, Pierre-Louis?? A Sudowoodo with Calm Mind!? I scoff!
+\b???: Ho ho ho ho ho ! Ho ho ho ho ho !
+\b???: Ho ho ho ho ho ! Ho ho ho ho ho !
+\bPIERRE-LOUIS: Mais regarde Charles-Henri ! Il est de nature modeste ! Et il a mis tout ses EV en vitesse et en attaque spéciale !
+\bPIERRE-LOUIS: But look, Charles-Henri! It has a Modest nature! And it put all its EVs in Speed and Special Attack!
+\bCHARLES-HENRI: Oulala je me re-gausse !!
+\bCHARLES-HENRI: Oh my, I scoff once more!!
+\bCHARLES-HENRI: HO HO HO HO HO ! HO HO HO HO HO !
+\bCHARLES-HENRI: HO HO HO HO HO ! HO HO HO HO HO !
+\bPETIT GARÇON: Euh... Maman ? Y'a des monsieurs bizarres qui m'embêtent !
+\bLITTLE BOY: Uh... Mom? There are weird men bothering me!
+\bMIA: Hé. Laissez-le tranquille.
+\bMIA: Hey. Leave him alone.
+\bPIERRE-LOUIS: Quoi !? Qu'entends-je !?
+\bPIERRE-LOUIS: What!? What do I hear!?
+\bCHARLES-HENRI: Je crois que cette gueuse veut saboter le noble mission de la Fédération Rixa In Majestatem !
+\bCHARLES-HENRI: I believe this wench wishes to sabotage the noble mission of the Society of Battle Connoisseurs !
+\bPIERRE-LOUIS: La Ligue s'est donné pour objectif d'élever le niveau de tout les dresseurs de Kalos ! Et nous ne laisserons personne se mettre en travers de notre chemin !
+\bPIERRE-LOUIS: The League has set itself the goal of raising the level of all of Kalos's trainers! And we shall let no one stand in our way!
+\rRAYA: Mia ?
+\rRAYA: Mia?
+\rRAYA: T'as fini d'installer les capteurs ? Les relevés météorologiques affichent des données incomplètes.
+\rRAYA: Have you finished installing the sensors? The weather readings are showing incomplete data.
+\bMIA: C'est ce que j'étais en train de faire, quand je suis tombé sur ces abrutis de la FRIM.
+\bMIA: That's what I was doing when I ran into these SBC idiots.
+\rRAYA: Encore eux ? Ils peuvent pas s'empêcher de saouler tout le monde, hein...
+\rRAYA: Them again? They just can't help annoying everyone, can they...
+\rRAYA: On les défonce ?
+\rRAYA: Wanna wreck them?
+\bMIA: On les défonce !
+\bMIA: Let's wreck them!
+\bCHARLES-HENRI: Tu entends ça Pierre-Louis !? Ces gueuses penses pouvoir surmonter nos stratégies hors-pair !!
+\bCHARLES-HENRI: Do you hear that, Pierre-Louis!? These wenches think they can overcome our peerless strategies!!
+\rRAYA: Ouais, ouais... c'est ça. Aller, dégainez qu'on en finisse.
+\rRAYA: Yeah, yeah... sure. Come on, draw your Poké Balls so we can get this over with.
+\bPIERRE-LOUIS: Saperlotte !! Nous avons été vaincus !!
+\bPIERRE-LOUIS: Egad!! We have been vanquished!!
+\bPIERRE-LOUIS: HA ! La victoire est notre !
+\bPIERRE-LOUIS: HA! Victory is ours!
+\rRAYA: Bon. Je sors mon équipe niveau 80.
+\rRAYA: Alright. I'm bringing out my level 80 team.
+\bCHARLE-HENRI: HA ! VITE, FUYONS !
+\bCHARLE-HENRI: HA! QUICK, LET US FLEE!
+\bMIA: Ça va, petit ?
+\bMIA: You okay, kid?
+\bPETIT GARÇON: Ils ont raisons... Chuis trop nul...
+\bLITTLE BOY: They're right... I'm so bad...
+\rRAYA: Hé. On s'en fout de ce qu'ils disent, ok ?
+\rRAYA: Hey. Who cares what they say ?
+\rRAYA: Il y a plein de manières d'apprécier les combats Pokémon, et elles ne consistent pas toutes à jouer des équipes suroptimisées.
+\rRAYA: There are plenty of ways to enjoy Pokémon battles, and they don't all involve playing overoptimized teams.
+\rRAYA: Tente des nouvelles choses et amuse-toi ! Crois-moi, tu iras beaucoup plus loin qu'eux comme ça.
+\rRAYA: Try new things and have fun !  Trust me, you'll go a lot further than they will that way.
+\bPETIT GARÇON: M...Merci beaucoup !
+\bLITTLE BOY: Th...Thank you so much!
+\bPETIT GARÇON: Tenez. Ils m'ont donné ce Pokémon pour "améliorer mes différents matchups", mais je préfère garder mon équipe.
+\bLITTLE BOY: Here. They gave me this Pokémon to "improve my various matchups", but I'd rather keep my team.
+\bPETIT GARÇON: Je pense qu'il sera mieux avec vous.
+\bLITTLE BOY: I think it'll be better off with you.
+\rRAYA: Reviens me voir si ces abrutis t'embêtent à nouveau. Amuse-toi bien !
+\rRAYA: Come back and see me if those idiots bother you again. Have fun!
 \bPETITE FILLE: ...Snif
 \bLITTLE GIRL: ...sniff
 \bMIA: Bah alors petite, qu'est-ce qui se passe ?
@@ -406,6 +468,8 @@ You can teach your Pokémon new moves.
 \bLITTLE GIRL: Oh! That would be wonderful!
 \bDOMESTIQUE: Super ! Allons proposer cela à vos parents.
 \bSERVANT: Great! Let's go suggest that to your parents.
+\bPETIT GARÇON: Simularbre, Rattata, Aspicot, Insolourdo. Je vous promet qu'un jour, nous règnerons sur la ligue Pokémon.
+\bLITTLE BOY: Sudowoodo, Rattata, Weedle, Dunsparce. I promise you that one day, we'll rule the Pokémon League.
 \bAPPRENTIE: Magikarp-sama ! Comment pouvons- nous égaler votre puissance ?
 \bAPPRENTICE: Magikarp-sama! How can we ever match your power?
 \bAPPRENTI: Comment oses-tu !? La puissance de Magikarp-sama est inégalable !
@@ -440,14 +504,6 @@ Challenge Magikarp-sama ?
 \bAPPRENTICE: I will never forget you!
 \bQuelle force !
 \bWhat strength!
-\bSkibidi.
-\bSkibidi.
-\bSkibidi toilet est une oeuvre qui dénonce les travers de nos sociétés capitalistes.
-\bSkibidi toilet is a work that denounces the flaws of our capitalist societies.
-\bÀ travers l'affrontement entre les skibidi et les hommes télé, elle dépeint le combat millénaire entre le chaos et l'ordre. La liberté et la dictature.
-\bThrough the clash between the Skibidi and the TV Men, it depicts the millennial struggle between chaos and order. Freedom and dictatorship.
-Vous arrêtez d'écouter.
-You stop listening.
 \bDAN: Yo meuf.
 \bDAN: Yo, girl.
 \bDAN: Tu dégages grave une vibe artistique !
@@ -485,7 +541,7 @@ You stop listening.
 \bDAN: Vous êtes prêts les guys ???
 \bDAN: Are you ready, guys???
 \bDAN: Vous êtes prêts pour la répétition finale ???
-\bDAN: Vous êtes prêts pour la répétition finale ???
+\bDAN: Are you ready for the final rehearsal???
 \bDAN: Wow ! Tu gères ! Merci meuf !
 \bDAN: Wow! You're killing it! Thanks, girl!
 \bDAN: Grâce à toi le spectacle sera ouf !
@@ -510,8 +566,20 @@ You stop listening.
 \bDAN: Cool! So, who's coming with you?
 \bDAN: Bon voyage !
 \bDAN: Enjoy your trip!
+\bSkibidi.
+\bSkibidi.
+\bSkibidi toilet est une oeuvre qui dénonce les travers de nos sociétés capitalistes.
+\bSkibidi toilet is a work that denounces the flaws of our capitalist societies.
+\bÀ travers l'affrontement entre les skibidi et les hommes télé, elle dépeint le combat millénaire entre le chaos et l'ordre. La liberté et la dictature.
+\bThrough the clash between the Skibidi and the TV Men, it depicts the millennial struggle between chaos and order. Freedom and dictatorship.
+Vous arrêtez d'écouter.
+You stop listening.
 \bQuelle élégance !
 \bSuch elegance!
+\bJ'aime le bruit blanc de l'eau.
+\bI love the white noise of water.
+\bJ'aime me battre.
+\bI love to fight.
 \bELSA-MINA: ...
 \bLUSAMINE: ...
 \bELSA-MINA: Réponds-moi honnêtement: penses-tu que tout le monde puisse être pardonné ?
@@ -556,12 +624,6 @@ You stop listening.
 \bGLADION: Are you ready?
 \bELSA-MINA: ...Oui. Allons-y.
 \bLUSAMINE: ...Yes. Let's go.
-\bJ'aime le bruit blanc de l'eau.
-\bI love the white noise of water.
-\bJ'aime me battre.
-\bI love to fight.
-\bMaître magikarp est mon socle !
-\bMaster Magikarp is my rock!
 \f[staryu]...
 \f[staryu]...
 \bMIA: Oh ! Un stari ! Il est trop mimi !
@@ -580,10 +642,8 @@ You suddenly fall into a deep sleep...
 \bMIA: Wha... What... Why?
 Stari a trouvé ça très drôle. Il souhaite rejoindre votre équipe.
 Staryu found that very funny. It wishes to join your team.
-\bJe suis en train de build mon entreprenor mindset.
-\bI'm currently building my entreprenor mindset.
-\bA Girl Boss on her way to build her empire.
-\bA Girl Boss on her way to build her empire.
+\bMaître magikarp est mon socle !
+\bMaster Magikarp is my rock!
 \bMIA: Toute ma vie, j'ai attendu ce moment. Et maintenant, ça y est. C'est fini.
 \bMIA: My whole life, I've waited for this moment. And now, this is it. It's over.
 \bMIA: J'ai obtenu tout les badges. J'ai vaincu le conseil 4. J'ai gagné contre la maître de la ligue.
@@ -600,6 +660,16 @@ Staryu found that very funny. It wishes to join your team.
 \bMIA: Hehe... We'll see about that!
 \bMIA: Merci.
 \bMIA: Thank you.
+\bJe suis en train de build mon entreprenor mindset.
+\bI'm currently building my entreprenor mindset.
+\bA Girl Boss on her way to build her empire.
+\bA Girl Boss on her way to build her empire.
+\bMaître magikarp, vous avez sauvé ma vie !
+\bMaster Magikarp, you saved my life!
+\bJ'aime. Les. Shorts.
+\bI. Like. Shorts.
+\bJ'aime les shorts, ça garde mes genoux bien au frais.
+\bI like shorts! They're comfy and easy to wear!
 \bKEVIN: Partez ! Sinon, il va me retrouver...
 \bKEVIN: Go away! Otherwise, he'll find me...
 \bMIA: Vous jouez à cache-cache ?? Trop cool !! Je peux jouer !?
@@ -656,12 +726,6 @@ Staryu found that very funny. It wishes to join your team.
 \bKEVIN: Thanks for standing up for me earlier. Here, for your trouble.
 \bKEVIN: Bonne journée !
 \bKEVIN: Have a great day!
-\bJ'aime. Les. Shorts.
-\bI. Like. Shorts.
-\bJ'aime les shorts, ça garde mes genoux bien au frais.
-\bI like shorts! They're comfy and easy to wear!
-\bMaître magikarp, vous avez sauvé ma vie !
-\bMaster Magikarp, you saved my life!
 Oui
 Yes
 Non

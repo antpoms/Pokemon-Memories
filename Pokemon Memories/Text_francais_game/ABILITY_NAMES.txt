@@ -6,6 +6,10 @@ Genetic Power
 Pouvoir Génétique
 Blood Lust
 Soif de Sang
+Divine Aura
+Divine Aura
+Eelevate
+Eelevate
 Anger Shell
 Courroupace
 Armor Tail
@@ -86,3 +90,5 @@ Tera Shell
 Téra-Carapace
 Teraform Zero
 Téraformation 0
+Spicy Spray
+Spicy Spray

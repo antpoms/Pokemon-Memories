@@ -2,6 +2,10 @@
 # translate every second line of this file.
 #-------------------------------
 [Map032]
+\bJOURNALISTE: "Face aux accusations, un cadre de Nexus s'enfuie comme une merde face à nos journalistes"
+\bJOURNALIST: "Faced with accusations, Nexus executive runs away from our journalists like a piece of shit"
+\bJOURNALISTE: Ça fais un super titre, non ?
+\bJOURNALIST: That makes a great headline, right?
 \rRAYA: Tu as de la chance.
 \rRAYA: You're in luck.
 \rRAYA: Un collègue de la région de Johto m'a récemment confié 3 Pokémon.
@@ -120,6 +124,8 @@ Le potentiel de vos Pokémon a été maximisé !
 Your Pokémon's potential has been maximized!
 \bMIA: C'est l'heure du-
 \bMIA: It's time for-
+\bCAMERAMAN: Ça va faire des vues sur Tiktok ça.
+\bCAMERAMAN: That's gonna get views on TikTok.
 \rRAYA: Tu les as trouvé ?
 \rRAYA: Did you find them?
 \rRAYA: En général, ils aiment bien jouer à côté du pont.
@@ -314,6 +320,58 @@ It's going to hide!
 \bI hope we cross paths at the tournament!
 \bFeur.
 \bLigma.
+\bJOURNALISTE: Steve Stevenson, vous travaillez pour Nexus depuis plus de 20 ans.
+\bJOURNALIST: Steve Stevenson, you've worked for Nexus for over 20 years.
+\bJOURNALISTE: Comment décririez-vous votre rôle au sein de l'entreprise ?
+\bJOURNALIST: How would you describe your role within the company?
+\bSTEVE: Mon rôle ? C'est très simple.
+\bSTEVE: My role? It's very simple.
+\bSTEVE: Chez Nexus, nous voulons explorer de nouveaux horizons pour l'humanité, à la croisée de l'innovation et des nouvelles technologies.
+\bSTEVE: At Nexus, we want to explore new horizons for humanity, at the crossroads of innovation and new technologies.
+\bSTEVE: En tant que CGRI lead manager, je fais le lien entre les team RVJF et DHT pour améliorer les perf benchmark de nos IA IOT agentiques.
+\bSTEVE: As CGRI lead manager, I bridge the RVJF and DHT teams to improve the benchmark perf of our agentic IoT AIs.
+\bSTEVE: Ce que j'aime dans mon travail. c'est avant tout le lien humain et l'aventure commune avec mes équipes.
+\bSTEVE: What I love about my job is, above all, the human connection and the shared adventure with my teams.
+\bSTEVE: J'essaie d'être comme un père pour eux, comme le CEO l'a été pour moi, puisque c'est littéralement mon père.
+\bSTEVE: I try to be like a father to them, as the CEO has been for me, since he's literally my father.
+\bSTEVE: Ensemble, nous faisons le maximum pour rendre le monde meilleur et dépasser les limites du possible !
+\bSTEVE: Together, we do everything we can to make the world a better place and push beyond the limits of the possible!
+\bJOURNALISTE: Une enquête récente de Poké Investigation révèle des documents compremettants sur les pratiques de Nexus.
+\bJOURNALIST: A recent investigation by Poké Investigation reveals incriminating documents about Nexus's practices.
+\bJOURNALISTE: Corruption, harcèlement, travail d'enfants dans des mines de cobalt, pollution des sols. Qu'est-ce que vous répondez à ces accusations ?
+\bJOURNALIST: Corruption, harassment, child labor in cobalt mines, soil pollution. What is your response to these accusations?
+\bSTEVE: Euh....Ah. Alors. Comment dire.
+\bSTEVE: Uh.... Ah. Well. How to put it.
+\bSTEVE: Nexus est une grande famille, et certains membre de la famille ont peut-être fais des erreurs...
+\bSTEVE: Nexus is a big family, and some members of the family may have made mistakes...
+\bSTEVE: Mais soyez certains que nous prenons TOUTES les mesures nécessaires pour éradiquer ces comportements.
+\bSTEVE: But rest assured that we are taking ALL necessary measures to eradicate these behaviors.
+\bJOURNALISTE: Votre nom apparaît 347 fois dans le dossier, et celui de votre père 853 fois.
+\bJOURNALIST: Your name appears 347 times in the file, and your father's 853 times.
+\bJOURNALISTE: Vous êtes à vrai dire, au centre de la majorité des accusations.
+\bJOURNALIST: You are, in fact, at the center of most of the accusations.
+\bSTEVE: Euuuuuuuuhhhhhh...
+\bSTEVE: Uuuuuuuuhhhhhh...
+\bSTEVE: Oh mais ça alors mais dis donc ! Une dresseuse !
+\bSTEVE: Oh my, well I never! A trainer!
+\bSTEVE: J'annonce officiellement que Nexus organise un concours de combat Pokémon ! Le Neo Nexus Ultimate Tournament !
+\bSTEVE: I officially announce that Nexus is organizing a Pokémon battle contest! The Neo Nexus Ultimate Tournament!
+\bSTEVE: Commençons dès à présent le premier match!
+\bSTEVE: Let's start the first match right now!
+\bSTEVE: Bravo ! Vous avez gagné le Neo Nexus Ultimate Tournament !
+\bSTEVE: Congratulations! You won the Neo Nexus Ultimate Tournament!
+\bSTEVE: Voici votre récompense !
+\bSTEVE: Here is your reward!
+\bSTEVE: Ouillouillouillouille ! Vous avez malheureusement perdu face à mon immense talent !
+\bSTEVE: Ouch ouch ouch ouch! Unfortunately, you lost to my immense talent!
+\bSTEVE: L'important c'est de participer ! Tenez. Voici votre lot de consolation.
+\bSTEVE: The important thing is to take part! Here. Here's your consolation prize.
+\bJOURNALISTE: Monsieur Stevenson. Vous n'avez pas répondu à la question.
+\bJOURNALIST: Mr. Stevenson. You didn't answer the question.
+\bSTEVE: Saperlipopette j'ai un meeting que j'avais complètement oublié zut alors tchao bye-byyyyyyyyye !!
+\bSTEVE: Gosh darn I had a meeting I completely forgot about shoot ciao bye-byeeeeeeeee!!
+\bJOURNALISTE: Hé merde.
+\bJOURNALIST: Shit.
 Découvrez le premier train ayant relié les régions de Kanto et Johto ! Une exposition présentée par Sylphe Co.
 Discover the first train to connect the Kanto and Johto regions! An exhibition presented by Silph Co.
 PS: Veuillez ne pas monter dans le train.

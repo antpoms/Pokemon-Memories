@@ -6,6 +6,10 @@ Genetic Power
 Genetic Power
 Blood Lust
 Blood Lust
+Divine Aura
+Divine Aura
+Eelevate
+Eelevate
 Anger Shell
 Anger Shell
 Armor Tail
@@ -86,3 +90,5 @@ Tera Shell
 Tera Shell
 Teraform Zero
 Teraform Zero
+Spicy Spray
+Spicy Spray

@@ -2,10 +2,474 @@
 # translate every second line of this file.
 #-------------------------------
 [Map032]
+\bJOURNALISTE: "Face aux accusations, un cadre de Nexus s'enfuie comme une merde face à nos journalistes"
+\bJOURNALISTE: "Face aux accusations, un cadre de Nexus s'enfuie comme une merde face à nos journalistes"
+\bJOURNALISTE: Ça fais un super titre, non ?
+\bJOURNALISTE: Ça fais un super titre, non ?
+\rRAYA: Tu as de la chance.
+\rRAYA: Tu as de la chance.
+\rRAYA: Un collègue de la région de Johto m'a récemment confié 3 Pokémon.
+\rRAYA: Un collègue de la région de Johto m'a récemment confié 3 Pokémon. 
+\rRAYA: Ils sont justement en train de se balader dans le parc.
+\rRAYA: Ils sont justement en train de se balader dans le parc.
+\rRAYA: Tu pourrais aller les chercher ?
+\rRAYA: Tu pourrais aller les chercher ?
+\bMIA: Dacodac !
+\bMIA: Dacodac ! 
+Vous avez retrouvé les 3 Pokémon !
+Vous avez retrouvé les 3 Pokémon !
+\rRAYA: Ils ont l'air de bien t'aimer.
+\rRAYA: Ils ont l'air de bien t'aimer.
+\rRAYA: Alors ? Qui sera ton partenaire ?
+\rRAYA: Alors ? Qui sera ton partenaire ?
+\bMIA: Salut toi !
+\bMIA: Salut toi !
+\bMIA: Tu vas voir, on va bien s'entendre toi et moi !
+\bMIA: Tu vas voir, on va bien s'entendre toi et moi !
+\rRAYA: Vous êtes trop mignons !
+\rRAYA: Vous êtes trop mignons !
+\rRAYA: Allez vous deux, c'est l'heure de rentrer dans vos pokéballs.
+\rRAYA: Allez vous deux, c'est l'heure de rentrer dans vos pokéballs.
+\rRAYA: Je mets la facture sur ton compte ?
+\rRAYA: Je mets la facture sur ton compte ?
+\bMIA: Euh...quelle facture ?
+\bMIA: Euh...quelle facture ?
+\rRAYA: Celle qui officialise le contrat d'adoption, voyons.
+\rRAYA: Celle qui officialise le contrat d'adoption, voyons.
+\rRAYA: Tu préfère 500000$ maintenant ou tu préfères payer en 3 fois ?
+\rRAYA: Tu préfère 500000$ maintenant ou tu préfères payer en 3 fois ?
+\bMIA: COMBIEN ???
+\bMIA: COMBIEN ???
+\rRAYA: 500000$.
+\rRAYA: 500000$.
+\rRAYA: Il faut bien payer les vaccins et les vétérinaires, sans parler des abonnements aux centres Pokémon...
+\rRAYA: Il faut bien payer les vaccins et les vétérinaires, sans parler des abonnements aux centres Pokémon...
+\bMIA: MAIS C'ÉTAIT PAS GRATUIT TOUT ÇA ???
+\bMIA: MAIS C'ÉTAIT PAS GRATUIT TOUT ÇA ???
+\rRAYA: Euh...non.
+\rRAYA: Euh...non.
+\rRAYA: Rassure-moi, tu sais que c'est ta mère qui payait pour ça quand tu étais petite ?
+\rRAYA: Rassure-moi, tu sais que c'est ta mère qui payait pour ça quand tu étais petite ?
+\bMIA: Euh...ouais... grave... haha...
+\bMIA: Euh...ouais... grave... haha...
+\rRAYA: Il te reste combien sur ton compte ?
+\rRAYA: Il te reste combien sur ton compte ?
+\bMIA: PAS ASSEZ DU TOUT !!!
+\bMIA: PAS ASSEZ DU TOUT !!!
+\bMIA: STEUPLÉ RAYOU !! FAIS-MOI UN PRIX D'AMI !!
+\bMIA: STEUPLÉ RAYOU !! FAIS-MOI UN PRIX D'AMI !!
+\rRAYA: Tu sais que ce que tu demandes est complètement illégal ?
+\rRAYA: Tu sais que ce que tu demandes est complètement illégal ?
+\bMIA: STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ-
+\bMIA: STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ STEUPLÉ-
+\rRAYA: Héhé, j'ai peut-être une solution.
+\rRAYA: Héhé, j'ai peut-être une solution.
+\rRAYA: J'ai besoin de quelqu'un pour m'accompagner dans mes prochaines expéditions, mais mes assistants sont tous déjà occupés ici.
+\rRAYA: J'ai besoin de quelqu'un pour m'accompagner dans mes prochaines expéditions, mais mes assistants sont tous déjà occupés ici.
+\rRAYA: Si je t'embauche en tant que stagiaire, le labo pourra financer tes déplacements et prendre en charge les frais liés à tes Pokémon.
+\rRAYA: Si je t'embauche en tant que stagiaire, le labo pourra financer tes déplacements et prendre en charge les frais liés à tes Pokémon.
+\rRAYA: Qu'est-ce que tu en dis ?
+\rRAYA: Qu'est-ce que tu en dis ?
+\bMIA: Tu veux que je sois ton larbin pendant 1 mois, c'est ça ?
+\bMIA: Tu veux que je sois ton larbin pendant 1 mois, c'est ça ?
+\rRAYA: Yep.
+\rRAYA: Yep.
+\rRAYA: Mais la nourriture est comprise dans les frais professionels.
+\rRAYA: Mais la nourriture est comprise dans les frais professionels.
+Vous signez immédiatement la convention de stage.
+Vous signez immédiatement la convention de stage.
+\bMIA: Parfait ! Je commence quand ?
+\bMIA: Parfait ! Je commence quand ?
+\rRAYA: Maintenant.
+\rRAYA: Maintenant.
+\rRAYA: Tiens, prends ça.
+\rRAYA: Tiens, prends ça.
+\rRAYA: Tes Pokémon ont besoin d'entraînement.
+\rRAYA: Tes Pokémon ont besoin d'entraînement.
+\rRAYA: Reviens me voir quand tu auras battu 4 dresseurs.
+\rRAYA: Reviens me voir quand tu auras battu 4 dresseurs.
+De nouvelles quêtes ont été ajoutés à votre liste de quêtes.
+De nouvelles quêtes ont été ajoutés à votre liste de quêtes.
+Ces vestiges ont été retrouvés sur l'île Crache-Feu, aujourd'hui engloutie à cause de la monté des eaux.
+Ces vestiges ont été retrouvés sur l'île Crache-Feu, aujourd'hui engloutie à cause de la monté des eaux.
+Les inscriptions à l'arrière des tablettes se traduisent par:
+Les inscriptions à l'arrière des tablettes se traduisent par:
+''Pour que l'élu d'Arceus puissent lancer l'appel ancestral, il doit résoudre les énigmes de l'espace et du temps."
+''Pour que l'élu d'Arceus puissent lancer l'appel ancestral, il doit résoudre les énigmes de l'espace et du temps."
+Jouer avec Caninos ?
+Jouer avec Caninos ?
+\bMIA: C'est l'heure de passer aux choses sérieuses.
+\bMIA: C'est l'heure de passer aux choses sérieuses.
+\bMIA: Ok mon petit pote. J'ai une bonne et une mauvaise nouvelle.
+\bMIA: Ok mon petit pote. J'ai une bonne et une mauvaise nouvelle.
+\bMIA: La mauvaise nouvelle, c'est que tu es globalement NUL.
+\bMIA: La mauvaise nouvelle, c'est que tu es globalement NUL.
+\bMIA: Je vais pas te mentir. Si on croise un Dracolosse dans les hautes herbes, on est dans la merde.
+\bMIA: Je vais pas te mentir. Si on croise un Dracolosse dans les hautes herbes, on est dans la merde.
+\bMIA: Mais la bonne nouvelle, c'est qu'on peut changer ça ! Grâce au-
+\bMIA: Mais la bonne nouvelle, c'est qu'on peut changer ça ! Grâce au-
+\bMIA: Ok la team. J'ai une bonne et une mauvaise nouvelle.
+\bMIA: Ok la team. J'ai une bonne et une mauvaise nouvelle.
+\bMIA: La mauvaise nouvelle, c'est que vous êtes globalement NULS.
+\bMIA: La mauvaise nouvelle, c'est que vous êtes globalement NULS.
+\bMIA: Je vais pas vous mentir. Si on croise un Dracolosse dans les hautes herbes, on est dans la merde.
+\bMIA: Je vais pas vous mentir. Si on croise un Dracolosse dans les hautes herbes, on est dans la merde.
+\bMIA: C'EST PARTI !!!
+\bMIA: C'EST PARTI !!!
+Salut à tous ! C'est Fildrong !
+Salut à tous ! C'est Fildrong !
+Aujourd'hui, on se retrouve pour un nouveau top stratégique sur vos daronnes.
+Aujourd'hui, on se retrouve pour un nouveau top stratégique sur vos daronnes.
+Le potentiel de vos Pokémon a été maximisé !
+Le potentiel de vos Pokémon a été maximisé !
+\bMIA: C'est l'heure du-
+\bMIA: C'est l'heure du-
+\bCAMERAMAN: Ça va faire des vues sur Tiktok ça.
+\bCAMERAMAN: Ça va faire des vues sur Tiktok ça.
+\rRAYA: Tu les as trouvé ?
+\rRAYA: Tu les as trouvé ?
+\rRAYA: En général, ils aiment bien jouer à côté du pont.
+\rRAYA: En général, ils aiment bien jouer à côté du pont.
+\bMIA: Je peux prendre les 3 ?
+\bMIA: Je peux prendre les 3 ?
+\rRAYA: Non.
+\rRAYA: Non.
+\rRAYA: Qu'est-ce que tu veux ?
+\rRAYA: Qu'est-ce que tu veux ?
+\bMIA: Ça y est ! J'ai battu 4 dresseurs !
+\bMIA: Ça y est ! J'ai battu 4 dresseurs !
+\rRAYA: Cool. Plus qu'un, donc.
+\rRAYA: Cool. Plus qu'un, donc.
+\bMIA: Comment ça ?
+\bMIA: Comment ça ?
+\rRAYA: Tu croyais que j'allais t'engager sans t'avoir testé moi-même ?
+\rRAYA: Tu croyais que j'allais t'engager sans t'avoir testé moi-même ?
+\rRAYA: Prépare-toi, bestie.
+\rRAYA: Prépare-toi, bestie.
+\rRAYA: Désolé. J'avais oublié que tu avais une nouvelle équipe.
+\rRAYA: Désolé. J'avais oublié que tu avais une nouvelle équipe.
+\rRAYA: Laisse-moi prendre des Pokémon... plus proches de ton niveau.
+\rRAYA: Laisse-moi prendre des Pokémon... plus proches de ton niveau.
+\bMIA: CHEH !! J'AI GAGNÉ !!
+\bMIA: CHEH !! J'AI GAGNÉ !!
+\rRAYA: Héhé... Pour une fois.
+\rRAYA: Héhé... Pour une fois.
+\bMIA: Chut. J'entends pas les rageux.
+\bMIA: Chut. J'entends pas les rageux.
+\bMIA: DANSE DE LA VICTOIRE !!
+\bMIA: DANSE DE LA VICTOIRE !!
+\rRAYA: ...
+\rRAYA: ...
+\rRAYA: Bon, tu prépareras tes affaires. On se retrouve à la gare demain à 8h.
+\rRAYA: Bon, tu prépareras tes affaires. On se retrouve à la gare demain à 8h.
+\rRAYA: Prends de quoi prendre des notes, je t'expliquerai tes missions plus en détails.
+\rRAYA: Prends de quoi prendre des notes, je t'expliquerai tes missions plus en détails.
+\rRAYA: Mia ?
+\rRAYA: Mia ?
+\bMIA: Yep ?
+\bMIA: Yep ?
+\rRAYA: Non, rien.
+\rRAYA: Non, rien.
+\rRAYA: Bah alors ? T'as perdu ?
+\rRAYA: Bah alors ? T'as perdu ?
+\bMIA: Oui bon ça va, hein.
+\bMIA: Oui bon ça va, hein.
+Un étrange mécanisme apparaît.
+Un étrange mécanisme apparaît.
+Vous entendez un mécanisme interne se mettre en route.
+Vous entendez un mécanisme interne se mettre en route.
+Le mécanisme est déjà enclenché.
+Le mécanisme est déjà enclenché.
+Le roi de la mare vous juge du regard.
+Le roi de la mare vous juge du regard.
+\f[THE KING]...
+\f[THE KING]...
+Une aura puissante se dégage du roi de la mare.
+Une aura puissante se dégage du roi de la mare.
+Des frissons parcourent votre nuque.
+Des frissons parcourent votre nuque.
+Le roi de la mare souhaite tester vos aptitudes.
+Le roi de la mare souhaite tester vos aptitudes.
+Affronter le roi de la mare ?
+Affronter le roi de la mare ?
+Vous tenez à la vie.
+Vous tenez à la vie.
+Le roi reconnaît votre valeur.
+Le roi reconnaît votre valeur.
+Il pense que vous pourrez être utile en tant que chevalier de son empire.
+Il pense que vous pourrez être utile en tant que chevalier de son empire.
+Il décide de conquérir le monde à vos côtés.
+Il décide de conquérir le monde à vos côtés.
+\f[arcanine angry]...
+\f[arcanine angry]...
+\f[growlith joyous]...
+\f[growlith joyous]...
+Caninos souhaite vous rejoindre !
+Caninos souhaite vous rejoindre !
+\b???: Besoin d'air ?
+\b???: Besoin d'air ?
+\rRAYA: On se connaît ?
+\rRAYA: On se connaît ?
+\b???: Vous, non. Mais moi, oui.
+\b???: Vous, non. Mais moi, oui.
+\b???: Raya Koa. Née le 22 mai 2001 à Alola. Emménage à Kalos en 2015.
+\b???: Raya Koa. Née le 22 mai 2001 à Alola.  Emménage à Kalos en 2015. 
+\b???: Intègre l'université d'Illumis en 2019, spécialité biologie comportementale. Termine major de sa promotion.
+\b???: Intègre l'université d'Illumis en 2019, spécialité biologie comportementale. Termine major de sa promotion.
+\b???:Contribue à plusieurs études sur le dépassement des limites planétaires. Recrutée par Nexus en tant que chercheuse biodiversité et climat.
+\b???:Contribue à plusieurs études sur le dépassement des limites planétaires. Recrutée par Nexus en tant que chercheuse biodiversité et climat.
+\b???: En moyenne, vous prenez 8 cafés par jour et et dormez 6h par nuit.
+\b???: En moyenne, vous prenez 8 cafés par jour et et dormez 6h par nuit.
+\b???: J'ai tout bon ?
+\b???: J'ai tout bon ?
+\rRAYA: ...Qui êtes-vous ?
+\rRAYA: ...Qui êtes-vous ?
+\b???: Millie Keran. Police Internationale. J'aimerais vous poser quelques questions sur Zake Einer et la politique de Nexus.
+\b???: Millie Keran. Police Internationale. J'aimerais vous poser quelques questions sur Zake Einer et la politique de Nexus.
+\rRAYA: Vous voulez que je vous dévoile des secrets professionels ?
+\rRAYA: Vous voulez que je vous dévoile des secrets professionels ?
+\bMILLIE: Disont que nous pourrions faire un échange d'informations...
+\bMILLIE: Disont que nous pourrions faire un échange d'informations...
+\bMILLIE: J'ai la deuxième partie sur une clé USB. Si ça vous intéresse, voici ma carte.
+\bMILLIE: J'ai la deuxième partie sur une clé USB. Si ça vous intéresse, voici ma carte.
+\bMILLIE: Au plaisir.
+\bMILLIE: Au plaisir.
+\bTu penses que tu saurais faire atterrir un avion en cas d'urgence ?
+\bTu penses que tu saurais faire atterrir un avion en cas d'urgence ?
+\bEn vrai, ça doit pas être si compliqué.
+\bEn vrai, ça doit pas être si compliqué.
+\bJe ne dirais pas que je suis naif, je dirais que je suis optimiste.
+\bJe ne dirais pas que je suis naif, je dirais que je suis optimiste.
+Elekid créé un courant électrique entre ses antennes.
+Elekid créé un courant électrique entre ses antennes.
+C'est... du morse ?
+C'est... du morse ?
+\c[6]\f[en]... . .-. ...- .. -.-. . / .... ..- -- .- .. -. .
+\c[6]\f[en]... . .-. ...- .. -.-. . / .... ..- -- .- .. -. .
+\f[en]\c[6].- .--. .--. --- .-. - . .-. / .- .. -- .- -. - / -.. . .-. .-. .. .-..- .-. . / .-.. .- -... --- .-. .- - --- .. .-. .
+\f[en]\c[6].- .--. .--. --- .-. - . .-. / .- .. -- .- -. - / -.. . .-. .-. .. .-..- .-. .  / .-.. .- -... --- .-. .- - --- .. .-. .
+\bMIA: Dacodac ! Je t'apporte ça !
+\bMIA: Dacodac ! Je t'apporte ça !
+\f[ej]\c[6]-- . .-. -.-. .. / . ... -.-. .-.. .- ...- .
+\f[ej]\c[6]-- . .-. -.-. .. / . ... -.-. .-.. .- ...- . 
+\bMIA: Hé oh.
+\bMIA: Hé oh.
+\f[ej]\c[6]-... .- ... - --- -. / ..--..
+\f[ej]\c[6]-... .- ... - --- -. / ..--..
+\f[ej]\c[6]- --- .. / .... ..- -- .- .. -. . / -.. .-. ---. .-.. .
+\f[ej]\c[6]- --- .. / .... ..- -- .- .. -. . / -.. .-. ---. .-.. .
+\f[totodile joyous]Choisissez-vous Kaiminus ?
+\f[totodile joyous]Choisissez-vous Kaiminus ?
+\f[yamper joyous]...
+\f[yamper joyous]...
+\b???: Voltoutou ?
+\b???: Voltoutou ?
+\b???: Tu es là ! Je t'ai cherché partout !
+\b???: Tu es là ! Je t'ai cherché partout !
+\b???: Désolé pour le dérangement. Je m'appelle Sonia, et je suis la dresseuse de ce petit hyperactif.
+\b???: Désolé pour le dérangement. Je m'appelle Sonia, et je suis la dresseuse de ce petit hyperactif.
+\bSONIA: Tu veux encore jouer ?
+\bSONIA: Tu veux encore jouer ?
+\bSONIA: Désolé de vous demander ça, mais... ça vous tente un combat amical ?
+\bSONIA: Désolé de vous demander ça, mais... ça vous tente un combat amical ?
+\bSONIA: Ouf ! Il est enfin calmé !
+\bSONIA: Ouf ! Il est enfin calmé !
+\bSONIA: Vous êtes vraiment forte en tout cas.
+\bSONIA: Vous êtes vraiment forte en tout cas.
+\bSONIA: Ça tombe bien, j'ai un autre hyperactif avec moi.
+\bSONIA: Ça tombe bien, j'ai un autre hyperactif avec moi.
+\bSONIA: Il aimerais continuer à voyager, mais je dois rentrer aider ma grand-mère à Galar.
+\bSONIA: Il aimerais continuer à voyager, mais je dois rentrer aider ma grand-mère à Galar.
+\bSONIA: Tenez. Pour vous remercier d'avoir joué avec mon Voltoutou.
+\bSONIA: Tenez. Pour vous remercier d'avoir joué avec mon Voltoutou.
+\bSONIA: Bon voyage !
+\bSONIA: Bon voyage !
+\bHumain humain. Hum hum, humain.
+\bHumain humain. Hum hum, humain.
+\bT'as vu ? Je parle comme les Pokémon !
+\bT'as vu ? Je parle comme les Pokémon !
+\bTu penses que les Pokémon répètent leur nom parce qu'on les appelle comme ça ? Ou qu'on les appelle comme ça parce qu'ils répètent leur nom ?
+\bTu penses que les Pokémon répètent leur nom parce qu'on les appelle comme ça ? Ou qu'on les appelle comme ça parce qu'ils répètent leur nom ?
+\bLa première hypothèse est très anthropocentrée, mais la seconde implique que Regirock devrait s'appeler "ün ün ün KIKIkiKIKIkikiKIKI"
+\bLa première hypothèse est très anthropocentrée, mais la seconde implique que Regirock devrait s'appeler "ün ün ün KIKIkiKIKIkikiKIKI"
+Vous arrêtez d'écouter.
+Vous arrêtez d'écouter.
+\f[en]\c[6]... . .-. ...- .. -.-. . / .... ..- -- .- .. -. .
+\f[en]\c[6]... . .-. ...- .. -.-. . / .... ..- -- .- .. -. .
+\f[cyndaquil joyous]Choisissez-vous Héricendre ?
+\f[cyndaquil joyous]Choisissez-vous Héricendre ?
+Voltoutou veut jouer à cache-cache avec vous !
+Voltoutou veut jouer à cache-cache avec vous !
+Il part se cacher !
+Il part se cacher !
+\bTu as besoin de t'entraîner ?
+\bTu as besoin de t'entraîner ?
+\bJe te préviens, je suis en train de me préparer pour un tournoi régional. Donc ça fait peut-être un peu beaucoup vu le niveau de ton équipe.
+\bJe te préviens, je suis en train de me préparer pour un tournoi régional. Donc ça fait peut-être un peu beaucoup vu le niveau de ton équipe.
+\bTu veux quand même qu'on s'affronte ?
+\bTu veux quand même qu'on s'affronte ?
+\bComme tu veux. En guarde !
+\bComme tu veux. En guarde !
+\bWow ! Mais t'as ça dans le sang !
+\bWow ! Mais t'as ça dans le sang !
+\bSi tu veux, j'ai trouvé un Pokémon rare hier.
+\bSi tu veux, j'ai trouvé un Pokémon rare hier.
+\bJe n'ai pas trouver comment l'adapter à ma stratégie, mais peut-être que tu pourras l'aider à atteindre son plein potentiel !
+\bJe n'ai pas trouver comment l'adapter à ma stratégie, mais peut-être que tu pourras l'aider à atteindre son plein potentiel !
+\bJ'espère qu'on se croisera en tournoi !
+\bJ'espère qu'on se croisera en tournoi !
+\bFeur.
+\bFeur.
+\bJOURNALISTE: Steve Stevenson, vous travaillez pour Nexus depuis plus de 20 ans.
+\bJOURNALISTE: Steve Stevenson, vous travaillez pour Nexus depuis plus de 20 ans.
+\bJOURNALISTE: Comment décririez-vous votre rôle au sein de l'entreprise ?
+\bJOURNALISTE: Comment décririez-vous votre rôle au sein de l'entreprise ?
+\bSTEVE: Mon rôle ? C'est très simple.
+\bSTEVE: Mon rôle ? C'est très simple.
+\bSTEVE: Chez Nexus, nous voulons explorer de nouveaux horizons pour l'humanité, à la croisée de l'innovation et des nouvelles technologies.
+\bSTEVE: Chez Nexus, nous voulons explorer de nouveaux horizons pour l'humanité, à la croisée de l'innovation et des nouvelles technologies.
+\bSTEVE: En tant que CGRI lead manager, je fais le lien entre les team RVJF et DHT pour améliorer les perf benchmark de nos IA IOT agentiques.
+\bSTEVE: En tant que CGRI lead manager, je fais le lien entre les team RVJF et DHT pour améliorer les perf benchmark de nos IA IOT agentiques.
+\bSTEVE: Ce que j'aime dans mon travail. c'est avant tout le lien humain et l'aventure commune avec mes équipes.
+\bSTEVE: Ce que j'aime dans mon travail. c'est avant tout le lien humain et l'aventure commune avec mes équipes.
+\bSTEVE: J'essaie d'être comme un père pour eux, comme le CEO l'a été pour moi, puisque c'est littéralement mon père.
+\bSTEVE: J'essaie d'être comme un père pour eux, comme le CEO l'a été pour moi, puisque c'est littéralement mon père.
+\bSTEVE: Ensemble, nous faisons le maximum pour rendre le monde meilleur et dépasser les limites du possible !
+\bSTEVE: Ensemble, nous faisons le maximum pour rendre le monde meilleur et dépasser les limites du possible !
+\bJOURNALISTE: Une enquête récente de Poké Investigation révèle des documents compremettants sur les pratiques de Nexus.
+\bJOURNALISTE: Une enquête récente de Poké Investigation révèle des documents compremettants sur les pratiques de Nexus.
+\bJOURNALISTE: Corruption, harcèlement, travail d'enfants dans des mines de cobalt, pollution des sols. Qu'est-ce que vous répondez à ces accusations ?
+\bJOURNALISTE: Corruption, harcèlement, travail d'enfants dans des mines de cobalt, pollution des sols. Qu'est-ce que vous répondez à ces accusations ?
+\bSTEVE: Euh....Ah. Alors. Comment dire.
+\bSTEVE: Euh....Ah. Alors. Comment dire.
+\bSTEVE: Nexus est une grande famille, et certains membre de la famille ont peut-être fais des erreurs...
+\bSTEVE: Nexus est une grande famille, et certains membre de la famille ont peut-être fais des erreurs...
+\bSTEVE: Mais soyez certains que nous prenons TOUTES les mesures nécessaires pour éradiquer ces comportements.
+\bSTEVE: Mais soyez certains que nous prenons TOUTES les mesures nécessaires pour éradiquer ces comportements.
+\bJOURNALISTE: Votre nom apparaît 347 fois dans le dossier, et celui de votre père 853 fois.
+\bJOURNALISTE: Votre nom apparaît 347 fois dans le dossier, et celui de votre père 853 fois.
+\bJOURNALISTE: Vous êtes à vrai dire, au centre de la majorité des accusations.
+\bJOURNALISTE: Vous êtes à vrai dire, au centre de la majorité des accusations.
+\bSTEVE: Euuuuuuuuhhhhhh...
+\bSTEVE: Euuuuuuuuhhhhhh...
+\bSTEVE: Oh mais ça alors mais dis donc ! Une dresseuse !
+\bSTEVE: Oh mais ça alors mais dis donc ! Une dresseuse !
+\bSTEVE: J'annonce officiellement que Nexus organise un concours de combat Pokémon ! Le Neo Nexus Ultimate Tournament !
+\bSTEVE: J'annonce officiellement que Nexus organise un concours de combat Pokémon ! Le Neo Nexus Ultimate Tournament !
+\bSTEVE: Commençons dès à présent le premier match!
+\bSTEVE: Commençons dès à présent le premier match!
+\bSTEVE: Bravo ! Vous avez gagné le Neo Nexus Ultimate Tournament !
+\bSTEVE: Bravo ! Vous avez gagné le Neo Nexus Ultimate Tournament !
+\bSTEVE: Voici votre récompense !
+\bSTEVE: Voici votre récompense !
+\bSTEVE: Ouillouillouillouille ! Vous avez malheureusement perdu face à mon immense talent !
+\bSTEVE: Ouillouillouillouille ! Vous avez malheureusement perdu face à mon immense talent !
+\bSTEVE: L'important c'est de participer ! Tenez. Voici votre lot de consolation.
+\bSTEVE: L'important c'est de participer ! Tenez. Voici votre lot de consolation.
+\bJOURNALISTE: Monsieur Stevenson. Vous n'avez pas répondu à la question.
+\bJOURNALISTE: Monsieur Stevenson. Vous n'avez pas répondu à la question.
+\bSTEVE: Saperlipopette j'ai un meeting que j'avais complètement oublié zut alors tchao bye-byyyyyyyyye !!
+\bSTEVE: Saperlipopette j'ai un meeting que j'avais complètement oublié zut alors tchao bye-byyyyyyyyye !!
+\bJOURNALISTE: Hé merde.
+\bJOURNALISTE: Hé merde.
+Découvrez le premier train ayant relié les régions de Kanto et Johto ! Une exposition présentée par Sylphe Co.
+Découvrez le premier train ayant relié les régions de Kanto et Johto ! Une exposition présentée par Sylphe Co.
+PS: Veuillez ne pas monter dans le train.
+PS: Veuillez ne pas monter dans le train.
+PPS: Veuillez ne pas monter sur le train.
+PPS: Veuillez ne pas monter sur le train.
+PPPS: Veuillez ne pas aller sous le train.
+PPPS: Veuillez ne pas aller sous le train.
+PPPPS: Veuillez ne pas intéragir avec le train d'une quelconque manière qui pourrait le dégrader ou porter atteinte à votre sécurité physique ou morale.
+PPPPS: Veuillez ne pas intéragir avec le train d'une quelconque manière qui pourrait le dégrader ou porter atteinte à votre sécurité physique ou morale.
+PPPPPS: Bon sérieux organisez vos soirées ailleurs, ça deviens relou là.
+PPPPPS: Bon sérieux organisez vos soirées ailleurs, ça deviens relou là.
+\f[chikorita joyous]Choisissez-vous Germignon ?
+\f[chikorita joyous]Choisissez-vous Germignon ?
+\bMIA: Salut ! Je m'appelle Mia !
+\bMIA: Salut ! Je m'appelle Mia !
+\bMIA: Je viens d'avoir mon premier Pokémon, et on a besoin d'entraînement.
+\bMIA: Je viens d'avoir mon premier Pokémon, et on a besoin d'entraînement.
+\bMIA: Ça te tente un combat amical ?
+\bMIA: Ça te tente un combat amical ?
+\b???: Ouais attends, 30 secondes.
+\b???: Ouais attends, 30 secondes.
+\b???: C'est bon. Tu veux qu'on se batte ducoup ?
+\b???: C'est bon. Tu veux qu'on se batte ducoup ?
+\bMIA: MAIS T'ES DÉGUEULASSE !!
+\bMIA: MAIS T'ES DÉGUEULASSE !!
+\bMIA: RETIENS-TOI UN MINIMUM !! MERDE !!
+\bMIA: RETIENS-TOI UN MINIMUM !! MERDE !!
+\b???: Bah quoi ? Pisser, c'est naturel.
+\b???: Bah quoi ? Pisser, c'est naturel.
+\bMIA: C'EST PAS UNE RAISON POUR LE FAIRE DEVANT LES GENS !!
+\bMIA: C'EST PAS UNE RAISON POUR LE FAIRE DEVANT LES GENS !!
+\b???: Pourquoi ? C'est bien ce que font tes Pokémon.
+\b???: Pourquoi ? C'est bien ce que font tes Pokémon.
+\bMIA: C'EST PAS PAREIL !!
+\bMIA: C'EST PAS PAREIL !!
+\bMIA: BON, ÉCOUTE, EUH...
+\bMIA: BON, ÉCOUTE, EUH...
+\bMIA: Comment tu t'appelles ?
+\bMIA: Comment tu t'appelles ?
+\b???: Gab.
+\b???: Gab.
+\bMIA: BON, ÉCOUTE GAB ! DANS LA VIE, IL Y A UN TRUC QUI S'APPELLE LA POLITESSE, ET QUELQU'UN DOIT TE L'APPRENDRE !
+\bMIA: BON, ÉCOUTE GAB ! DANS LA VIE, IL Y A UN TRUC QUI S'APPELLE LA POLITESSE, ET QUELQU'UN DOIT TE L'APPRENDRE !
+\bGAB: Ok.
+\bGAB: Ok.
+\bGAB: C'est bon, t'es calmée ?
+\bGAB: C'est bon, t'es calmée ?
+\bMIA: Non.
+\bMIA: Non.
+\bGAB: Dommage.
+\bGAB: Dommage.
+\bMIA: MAIS REVIENS !!
+\bMIA: MAIS REVIENS !!
+\bMIA: Coucou les petits loups ! Comment ça va ?
+\bMIA: Coucou les petits loups ! Comment ça va ?
+\f[mankey angry]...
+\f[mankey angry]...
+\bMIA: Houla... Tout doux...
+\bMIA: Houla... Tout doux...
+\f[mankey]...
+\f[mankey]...
+Ferrosinge est surpris de voir vos Pokémon heureux.
+Ferrosinge est surpris de voir vos Pokémon heureux.
+\rRAYA: Mia ? Ça va ?
+\rRAYA: Mia ? Ça va ?
+\rRAYA: Désolé, ils sont un peu agressifs envers les humains.
+\rRAYA: Désolé, ils sont un peu agressifs envers les humains.
+\rRAYA: La forêt où ils vivaient a été détruite...
+\rRAYA: La forêt où ils vivaient a été détruite...
+\bMIA: Oh...
+\bMIA: Oh...
+\bMIA: Désolé, je voulais pas vous faire peur.
+\bMIA: Désolé, je voulais pas vous faire peur.
+\bMIA: Promis, je vais pas vous faire de mal. Je vous laisse tranquille maintenant...
+\bMIA: Promis, je vais pas vous faire de mal. Je vous laisse tranquille maintenant...
+Ferrosinge est curieux.
+Ferrosinge est curieux.
+Il décide de vous suivre.
+Il décide de vous suivre.
+Oui
+Oui
+Non
+Non
+Soigner mon équipe
+Soigner mon équipe
+Liste des Pokémon disponible
+Liste des Pokémon disponible
+J'ai battu 4 dresseurs !
+J'ai battu 4 dresseurs !
+--- ..- ..
+--- ..- ..
+-. --- -.
+-. --- -.
 Tu veux que je soigne ton équipe ?
 Tu veux que je soigne ton équipe ?
 Je devrais pouvoir tenter un truc...
-Je devrais pouvoir tenter un truc... 
+Je devrais pouvoir tenter un truc...
 Humain hum hum...
 Humain hum hum...
 Feur.

@@ -185,14 +185,6 @@ Name = Ingido Plateau
 MapPosition = 0,13,6
 Flags = DisableBoxLink
 #-------------------------------
-[039]   # Route 4
-Name = Route 4
-Outdoor = true
-ShowArea = true
-MapPosition = 0,11,6
-BattleBack = field
-MapSize = 2,11
-#-------------------------------
 [040]   # Route 4 Cycling Road
 Name = Route 4
 Outdoor = true
@@ -459,6 +451,10 @@ WildBattleBGM = Battle Wild Mountain
 TrainerBattleBGM = Battle Trainer Mountain
 #-------------------------------
 [083] #Pyrenem Mountain Inside (type null room)
+Name = Pyrenem Mountain
+BattleBack = grotto
+#-------------------------------
+[092] #Pyrenem Mountain Inside (cristal onix room)
 Name = Pyrenem Mountain
 BattleBack = grotto
 #-------------------------------

@@ -9015,3 +9015,15 @@ FunctionCode = HitThreeTimesAlwaysCriticalHit
 Priority = 10
 Flags = CanProtect,CanMirrorMove
 Description = Tu ne devrais pas pouvoir utiliser ce move, tricheur.
+#-------------------------------
+[CRISTALSTORM]
+Name = Cristal Storm
+Type = STELLAR
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = None
+Flags = Contact,CanProtect,CanMirrorMove
+Description = A physical attack in which the user charges and slams into the target with its whole body.

@@ -8,6 +8,10 @@ The user changes form when it uses specific moves.
 L'utilisateur change de forme lorssqu'il utilise certaines attaques.
 Defeating a foe lets it become more powerful. Powers up moves of the same type.
 Lorsqu'il met un ennemi KO, le Pokémon devient plus puissant. Augmente la puissance des capacités de même type.
+Sharply boosts all stats when entering a battle.
+Sharply boosts all stats when entering a battle.
+The Pokémon floats off the ground. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.
+The Pokémon floats off the ground. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.
 Gets a powerful boost if a hit makes its HP half or less.
 Obtient un puissant boost lorsque le Pokémon a moins de la moitié de ses PV.
 Prevents opposing Pokémon from using priority moves.
@@ -92,3 +96,5 @@ Resists all types when HP is full.
 Resists all types when HP is full.
 Eliminates all weather and terrain.
 Eliminates all weather and terrain.
+The foe is burned if the user is damaged.
+The foe is burned if the user is damaged.

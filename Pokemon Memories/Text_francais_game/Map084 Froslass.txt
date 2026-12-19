@@ -31,7 +31,7 @@ Le potentiel de vos Pokémon a été maximisé.
 \bVIEILLE DAME: On raconte qu'il y a très longtemps, vivait au village une jeune fille magnifique.
 \bVIEILLE DAME: On raconte qu'il y a très longtemps, vivait au village une jeune fille magnifique.
 \bVIEILLE DAME: Tout les prétendants de la région était à ses pieds, mais elle n'en avait que faire.
-\bVIEILLE DAME: Tout les prétendants de la région était à ses pieds, mais elle n'en avait que faire. 
+\bVIEILLE DAME: Tout les prétendants de la région était à ses pieds, mais elle n'en avait que faire.
 \bVIEILLE DAME: Ces perspectives de mariage ne l'intéressait guère, car elle était plus attirée par d'autres interêts.
 \bVIEILLE DAME: Ces perspectives de mariage ne l'intéressait guère, car elle était plus attirée par d'autres interêts.
 \bVIEILLE DAME: Depuis toute petite, elle était fascinée par la musique, et se voyait chanteuse d'opéra.

@@ -2,5 +2,785 @@
 # translate every second line of this file.
 #-------------------------------
 [Map042]
+Vous avez placé le premier capteur.
+Vous avez placé le premier capteur.
+Vous avez placé le deuxième capteur.
+Vous avez placé le deuxième capteur.
+Vous avez placé le troisième capteur.
+Vous avez placé le troisième capteur.
+Vous avez placé le quatrième capteur.
+Vous avez placé le quatrième capteur.
+Vous avez placé le dernier capteur.
+Vous avez placé le dernier capteur.
+\bTu savais qu'on pensait à une banane 8 fois par minute en moyenne ?
+\bTu savais qu'on pensait à une banane 8 fois par minute en moyenne ?
+\bTu savais qu'un pokémon sur deux était un keunotor !?
+\bTu savais qu'un pokémon sur deux était un keunotor !?
+\bTu veux être ma 100ème victoire d'affilée ?
+\bTu veux être ma 100ème victoire d'affilée ?
+\bWow ! J'avais pas pris une raclée pareille l'école des dresseurs !
+\bWow ! J'avais pas pris une raclée pareille l'école des dresseurs !
+\bCette fille avec son Tarsal... Je me demande ce qu'elle est devenue...
+\bCette fille avec son Tarsal... Je me demande ce qu'elle est devenue...
+\bTiens, la fondation Aether m'a confié ce Pokémon parce qu'ils ne savaient pas comment s'en occuper. Je pense qu'il sera mieux avec toi !
+\bTiens, la fondation Aether m'a confié ce Pokémon parce qu'ils ne savaient pas comment s'en occuper. Je pense qu'il sera mieux avec toi !
+\bIls n'ont pas voulu me dire d'où il venait,mais apparement, il n'arrêtait pas d'attaquer les autres Pokémon du refuge.
+\bIls n'ont pas voulu me dire d'où il venait,mais apparement, il n'arrêtait pas d'attaquer les autres Pokémon du refuge.
+\bQuelle grâce !
+\bQuelle grâce !
+\bMIA: Fuck le travail.
+\bMIA: Fuck le travail.
+\bMIA: C'est l'heure du-
+\bMIA: C'est l'heure du-
+\bMIA: CHI-FOU-MI !!
+\bMIA: CHI-FOU-MI !!
+\rRAYA: Je peux savoir ce que tu fous ?
+\rRAYA: Je peux savoir ce que tu fous ?
+\bMIA: \v[44] ! ATTAQUE !
+\bMIA: \v[44] ! ATTAQUE !
+Le potentiel de vos Pokémon a été maximisé !
+Le potentiel de vos Pokémon a été maximisé !
+\b???: Bah alors, Corayon ? Qu'est-ce qui se passe ?
+\b???: Bah alors, Corayon ? Qu'est-ce qui se passe ?
+\f[corsola sad]...
+\f[corsola sad]...
+\b???: Ta blessure est guérie pourtant...
+\b???: Ta blessure est guérie pourtant...
+\b???: Attends, tu veux rentrer chez toi, c'est ça ?
+\b???: Attends, tu veux rentrer chez toi, c'est ça ?
+\f[corsola happy]...
+\f[corsola happy]...
+\b???: Zut... Comment on va pouvoir faire...
+\b???: Zut... Comment on va pouvoir faire...
+\b???: Excuse-moi, tu es dresseuse ?
+\b???: Excuse-moi, tu es dresseuse ?
+\bMIA: Yep !
+\bMIA: Yep !
+\b???: Super ! Tu pourras peut-être nous donner un coup de main !
+\b???: Super ! Tu pourras peut-être nous donner un coup de main !
+\b???: Je m'appelle Flora, et je suis bénévole pour la fondation Aether. Nous oeuvrons pour la protection et le bien-être des Pokémon.
+\b???: Je m'appelle Flora, et je suis bénévole pour la fondation Aether. Nous oeuvrons pour la protection et le bien-être des Pokémon.
+\bFLORA: On a retrouvé ce Corayon dans un sale état il y a quelques semaines. Je pense qu'il était poursuivi par des braconniers...
+\bFLORA: On a retrouvé ce Corayon dans un sale état il y a quelques semaines. Je pense qu'il était poursuivi par des braconniers...
+\bFLORA: On a pu le soigner, mais il encore trop faible pour rentrer chez lui en affrontant les autres Pokémon sauvages.
+\bFLORA: On a pu le soigner, mais il encore trop faible pour rentrer chez lui en affrontant les autres Pokémon sauvages. 
+\bFLORA: Tu pourrais nous escorter sur le chemin ?
+\bFLORA: Tu pourrais nous escorter sur le chemin ?
+\bFLORA: Cool ! Merci beaucoup !
+\bFLORA: Cool ! Merci beaucoup !
+\bFLORA: Corayon ! On te ramène chez toi !
+\bFLORA: Corayon ! On te ramène chez toi !
+\bFLORA: Oh...Ok.
+\bFLORA: Oh...Ok.
+\bFLORA: ...
+\bFLORA: ...
+\bFLORA: Merci quand même...
+\bFLORA: Merci quand même...
+\bFLORA: On va continuer les nourrir pendant quelques semaines, mais vu leur état, ils n'en ont probablement pas pour très longtemps...
+\bFLORA: On va continuer les nourrir pendant quelques semaines, mais vu leur état, ils n'en ont probablement pas pour très longtemps...
+\bFLORA: S'il te plait. Prends soin de Corayon.
+\bFLORA: S'il te plait. Prends soin de Corayon.
+\rRAYA: Qué pasa amiga ?
+\rRAYA: Qué pasa amiga ?
+\rRAYA: (Mia, c'est pas le moment.)
+\rRAYA: (Mia, c'est pas le moment.)
+\bMIA: C'est bon ! J'ai installé les capteurs !
+\bMIA: C'est bon ! J'ai installé les capteurs !
+\rRAYA: (Mia, pas maintenant.)
+\rRAYA: (Mia, pas maintenant.)
+\b???: Tu ne nous présentes pas, Raya ?
+\b???: Tu ne nous présentes pas, Raya ?
+\rRAYA: ...
+\rRAYA: ...
+\rRAYA: Zake, je te présente Mia. Elle m'assistera dans mes recherches durant les prochaines semaines. Mia, je te présente-
+\rRAYA: Zake, je te présente Mia. Elle m'assistera dans mes recherches durant les prochaines semaines. Mia, je te présente-
+\b???: Zake Einer, vice-président de Nexus Corporation.
+\b???: Zake Einer, vice-président de Nexus Corporation.
+\bMIA: Oh ! C'est vous qui faites les Motismart ?
+\bMIA: Oh ! C'est vous qui faites les Motismart ?
+\bEINER: Entre autre, oui. Nous investissons dans différents secteurs.
+\bEINER: Entre autre, oui. Nous investissons dans différents secteurs.
+\bEINER: Les Motismarts restent la partie la plus visible, mais nous misons aussi beaucoup sur la réalité virtuelle, les énergies renouvelables, et-
+\bEINER: Les Motismarts restent la partie la plus visible, mais nous misons aussi beaucoup sur la réalité virtuelle, les énergies renouvelables, et-
+\rRAYA: Le projet ARK ?
+\rRAYA: Le projet ARK ?
+\bEINER: ...
+\bEINER: ...
+\bEINER: Qui t'en a parlé ?
+\bEINER: Qui t'en a parlé ?
+\rRAYA: Tu n'as pas à le savoir.
+\rRAYA: Tu n'as pas à le savoir.
+\rRAYA: Qu'est-ce que c'est que ce projet ? Pourquoi Nexus y consacre 28% de son budget ?
+\rRAYA: Qu'est-ce que c'est que ce projet ? Pourquoi Nexus y consacre 28% de son budget ?
+\bEINER: Tu sais bien que c'est confidentiel, Raya.
+\bEINER: Tu sais bien que c'est confidentiel, Raya.
+\rRAYA: J'en sais assez pour comprendre que les médias adoreraient en entendre parler.
+\rRAYA: J'en sais assez pour comprendre que les médias adoreraient en entendre parler.
+\rRAYA: "Nexus se retrouve impliqué dans du traffic d'êtres humains", ça fait une première page qui en jette, non ?
+\rRAYA: "Nexus se retrouve impliqué dans du traffic d'êtres humains", ça fait une première page qui en jette, non ?
+\bEINER: Vas-y. Parles-en à la presse. Je peux te donner des contacts, si tu veux.
+\bEINER: Vas-y. Parles-en à la presse. Je peux te donner des contacts, si tu veux.
+\rRAYA: Hein ?
+\rRAYA: Hein ?
+\rRAYA: Vous... n'allez rien faire ?
+\rRAYA: Vous... n'allez rien faire ?
+\bEINER: Oh si.
+\bEINER: Oh si.
+\bEINER: Nous serons obligés de porter plainte pour diffamation, et de détruire toutes les preuves de l'existence du projet.
+\bEINER: Nous serons obligés de porter plainte pour diffamation, et de détruire toutes les preuves de l'existence du projet.
+\bEINER: Après t'avoir viré et stoppé les financements de tes recherches, bien sûr.
+\bEINER: Après t'avoir viré et stoppé les financements de tes recherches, bien sûr.
+\rRAYA: Vous croyez que ça va m'arrêter ?
+\rRAYA: Vous croyez que ça va m'arrêter ?
+\bEINER: Raya, réfléchis.
+\bEINER: Raya, réfléchis.
+\bEINER: En quelques coups de fil, je peux détruire ta réputation et toutes tes chances de retrouver un emploi.
+\bEINER: En quelques coups de fil, je peux détruire ta réputation et toutes tes chances de retrouver un emploi.
+\bEINER: Tu vas passer ta vie dans un procès qu'on va faire traîner jusqu'à ce que tu n'aie plus de quoi le payer.
+\bEINER: Tu vas passer ta vie dans un procès qu'on va faire traîner jusqu'à ce que tu n'aie plus de quoi le payer.
+\bEINER: Tes assistants se retrouveront à la rue. Les Pokémon de ton refuge finiront à la fourrière. Nexus va abandonner toutes ses politiques durables.
+\bEINER: Tes assistants se retrouveront à la rue. Les Pokémon de ton refuge finiront à la fourrière. Nexus va abandonner toutes ses politiques durables.
+\bEINER: Et tout ça pour quoi ? Pour un combat que tu ne peux pas gagner ?
+\bEINER: Et tout ça pour quoi ? Pour un combat que tu ne peux pas gagner ?
+\bMIA: Hé !
+\bMIA: Hé !
+\bMIA: Vous ne toucherez pas à un cheveux de mon amie.
+\bMIA: Vous ne toucherez pas à un cheveux de mon amie.
+\bEINER: Bien sûr. Elle est assez intelligente pour comprendre que sa meilleure option est de garder le silence.
+\bEINER: Bien sûr. Elle est assez intelligente pour comprendre que sa meilleure option est de garder le silence.
+\bEINER: Mais si elle s'obstine à vouloir jouer les lanceuses d'alerte, elle devra en subir les conséquences.
+\bEINER: Mais si elle s'obstine à vouloir jouer les lanceuses d'alerte, elle devra en subir les conséquences.
+\bMIA: Pas tant que je serais là.
+\bMIA: Pas tant que je serais là.
+\bEINER: Très bien. Joue à l'héroïne si ça t'amuse.
+\bEINER: Très bien. Joue à l'héroïne si ça t'amuse.
+\bEINER: C'est bon, tu as fini ?
+\bEINER: C'est bon, tu as fini ?
+\rRAYA: Zake !
+\rRAYA: Zake !
+\rRAYA: Tu croyais vraiment qu'on pouvait changer les choses, ou c'était du vent ?
+\rRAYA: Tu croyais vraiment qu'on pouvait changer les choses, ou c'était du vent ?
+\bEINER: Rejoins-moi au siège le 15 avril. Je répondrais à toutes tes questions.
+\bEINER: Rejoins-moi au siège le 15 avril. Je répondrais à toutes tes questions.
+\bEINER: En attendant, évite de t'attirer des problèmes.
+\bEINER: En attendant, évite de t'attirer des problèmes.
+\bMIA: Connard.
+\bMIA: Connard.
+\rRAYA: Bah alors ? T'as perdu ?
+\rRAYA: Bah alors ? T'as perdu ?
+\bMIA: Oui bon ça va, hein.
+\bMIA: Oui bon ça va, hein.
+\bQuelle puissance !
+\bQuelle puissance !
+\bMIA: Wouhoooooooo !! Vamos a la playa amiga !!
+\bMIA: Wouhoooooooo !! Vamos a la playa amiga !!
+\rRAYA: On est là pour bosser, je te rappelle.
+\rRAYA: On est là pour bosser, je te rappelle.
+\rRAYA: Tiens, prends ça.
+\rRAYA: Tiens, prends ça.
+Raya vous confie 5 capteurs RMCP.
+Raya vous confie 5 capteurs RMCP.
+\rRAYA: J'ai besoin que tu installes ces capteurs dans les environs.
+\rRAYA: J'ai besoin que tu installes ces capteurs dans les environs.
+\rRAYA: Avec les données collectées, on devrait pouvoir établir un profil météorologique de la zone.
+\rRAYA: Avec les données collectées, on devrait pouvoir établir un profil météorologique de la zone.
+\rRAYA: Si tu as besoin de moi, je serais devant l'hôtel juste au-dessus.
+\rRAYA: Si tu as besoin de moi, je serais devant l'hôtel juste au-dessus.
+\bMIA: Hé oh, pourquoi tu viens pas installer des bidules avec moi, toi ?
+\bMIA: Hé oh, pourquoi tu viens pas installer des bidules avec moi, toi ?
+\rRAYA: J'ai un rendez-vous à 16h. Et une super stagiaire qui peut faire tous les trucs relous à ma place.
+\rRAYA: J'ai un rendez-vous à 16h. Et une super stagiaire qui peut faire tous les trucs relous à ma place.
+\rRAYA: Tiens, prend ça.
+\rRAYA: Tiens, prend ça.
+\rRAYA: Aller, amuse-toi bien !
+\rRAYA: Aller, amuse-toi bien !
+\bMIA: Conasse.
+\bMIA: Conasse.
+De nouvelles quêtes ont été ajoutés à votre liste de quêtes.
+De nouvelles quêtes ont été ajoutés à votre liste de quêtes.
+Vous pouvez apprendre de nouvelles capacités à vos Pokémons.
+Vous pouvez apprendre de nouvelles capacités à vos Pokémons.
+\bVIEIL HOMME: Excusez-moi madame, vous êtes dresseuse ?
+\bVIEIL HOMME: Excusez-moi madame, vous êtes dresseuse ?
+\bVIEIL HOMME: Vous pourrez peut-être m'aider alors.
+\bVIEIL HOMME: Vous pourrez peut-être m'aider alors.
+\bVIEIL HOMME: Ma femme et moi nous sommes rencontré aux îles Picassaut, au sud.
+\bVIEIL HOMME: Ma femme et moi nous sommes rencontré aux îles Picassaut, au sud.
+\bVIEIL HOMME: Tous les ans, nous y retournions en bâteau.
+\bVIEIL HOMME: Tous les ans, nous y retournions en bâteau.
+\bVIEIL HOMME: Goélise et moi dirigions le navire, pendant qu'elle et son Lanturn nous défendais des Pokémon sauvages et des dangers de la mer.
+\bVIEIL HOMME: Goélise et moi dirigions le navire, pendant qu'elle et son Lanturn nous défendais des Pokémon sauvages et des dangers de la mer. 
+\bVIEIL HOMME: Aujourd'hui, elle n'est plus là pour défendre le navire...
+\bVIEIL HOMME: Aujourd'hui, elle n'est plus là pour défendre le navire...
+\bVIEIL HOMME: On l'a enterré aux îles Picassaut, au milieu de ces paysages qu'elle aimait tant...
+\bVIEIL HOMME: On l'a enterré aux îles Picassaut, au milieu de ces paysages qu'elle aimait tant...
+\bVIEIL HOMME: J'ai essayé de continuer ce pélerinage sans elle, mais Goélise et moi ne sommes pas assez fort pour affronter la mer seuls.
+\bVIEIL HOMME: J'ai essayé de continuer ce pélerinage sans elle, mais Goélise et moi ne sommes pas assez fort pour affronter la mer seuls.
+\bVIEIL HOMME: J'en demande sûrement beaucoup mais... m'accompagneriez-vous dans ce voyage ?
+\bVIEIL HOMME: J'en demande sûrement beaucoup mais... m'accompagneriez-vous dans ce voyage ?
+\bVIEIL HOMME: Merci. Merci infiniment.
+\bVIEIL HOMME: Merci. Merci infiniment.
+\bVIEIL HOMME: Je... je comprends.
+\bVIEIL HOMME: Je... je comprends.
+\bVIEIL HOMME: C'était ses fleurs préférées...
+\bVIEIL HOMME: C'était ses fleurs préférées...
+\bVIEIL HOMME: Merci infiniment, madame.
+\bVIEIL HOMME: Merci infiniment, madame.
+\bMIA: Hé ! Mais c'est toi qui a pissé devant moi !
+\bMIA: Hé ! Mais c'est toi qui a pissé devant moi !
+\bMIA: MAIS REVIENS !!
+\bMIA: MAIS REVIENS !!
+\bGAB: T'es encore énervée ?
+\bGAB: T'es encore énervée ?
+\bMIA: OUI !
+\bMIA: OUI !
+\bMIA: DÉJÀ QUE TU PISSES DEVANT MOI ALORS QUE J'AI RIEN DEMANDÉ, EN PLUS TU TE BARRES AU LIEU DE T'EXCUSER !!
+\bMIA: DÉJÀ QUE TU PISSES DEVANT MOI ALORS QUE J'AI RIEN DEMANDÉ, EN PLUS TU TE BARRES AU LIEU DE T'EXCUSER !!
+\bMIA: T'AS AUCUN RESPECT !! T'ES VRAIMENT UNE GROSSE MERDE !!
+\bMIA: T'AS AUCUN RESPECT !! T'ES VRAIMENT UNE GROSSE MERDE !!
+\bGAB: ...
+\bGAB: ...
+\bMIA: MAIS TU M'ÉCOUTES !?
+\bMIA: MAIS TU M'ÉCOUTES !?
+\bGAB: Attends j'essaie de battre mon high score.
+\bGAB: Attends j'essaie de battre mon high score.
+\bMIA: ES-
+\bMIA: ES-
+\bMIA: PÈCE
+\bMIA: PÈCE
+\bMIA: DE
+\bMIA: DE
+\bMIA: CHEH ! Ça t'apprendra !
+\bMIA: CHEH ! Ça t'apprendra !
+\bGAB: Cool.
+\bGAB: Cool.
+\bMIA: Mais t'es encore sur ton jeu !?
+\bMIA: Mais t'es encore sur ton jeu !? 
+\bMIA: Donne-moi ça !
+\bMIA: Donne-moi ça !
+\bGAB: T'es assez naze à ce jeu.
+\bGAB: T'es assez naze à ce jeu.
+\bMIA: Chut. C'est ta tablette qui marche pas.
+\bMIA: Chut. C'est ta tablette qui marche pas.
+\bGAB: Tu te débrouilles pas mal.
+\bGAB: Tu te débrouilles pas mal.
+\bGAB: Tu peux continuer à jouer si tu veux.
+\bGAB: Tu peux continuer à jouer si tu veux.
+\bMIA: ...
+\bMIA: ...
+\bGAB: Désolé d'avoir pissé devant toi.
+\bGAB: Désolé d'avoir pissé devant toi.
+\bGAB: J'aime pas les règles inutiles, donc la plupart du temps je les ignore.
+\bGAB: J'aime pas les règles inutiles, donc la plupart du temps je les ignore.
+\bGAB: Mais des fois, ça blesse les gens, et là c'est pas cool de ma part.
+\bGAB: Mais des fois, ça blesse les gens, et là c'est pas cool de ma part.
+\bGAB: Donc désolé pour tout ça...
+\bGAB: Donc désolé pour tout ça...
+\bMIA: ...Merci.
+\bMIA: ...Merci.
+\bMIA: Et... désolé d'avoir dit que t'étais une grosse merde.
+\bMIA: Et... désolé d'avoir dit que t'étais une grosse merde.
+\bGAB: T'inquiète.
+\bGAB: T'inquiète.
+\bGAB: Tu veux jouer ?
+\bGAB: Tu veux jouer ?
+\bMIA: Avec plaisir !
+\bMIA: Avec plaisir !
+\bGAB: GG.
+\bGAB: GG.
+\bGAB: Tiens, prends ça.
+\bGAB: Tiens, prends ça.
+\b???: Tu entends ça Pierre-Louis ?? Un simularbre avec plénitude !? Je me gausse.
+\b???: Tu entends ça Pierre-Louis ?? Un simularbre avec plénitude !? Je me gausse.
+\b???: Ho ho ho ho ho ! Ho ho ho ho ho !
+\b???: Ho ho ho ho ho ! Ho ho ho ho ho !
+\bPIERRE-LOUIS: Mais regarde Charles-Henri ! Il est de nature modeste ! Et il a mis tout ses EV en vitesse et en attaque spéciale !
+\bPIERRE-LOUIS: Mais regarde Charles-Henri ! Il est de nature modeste ! Et il a mis tout ses EV en vitesse et en attaque spéciale ! 
+\bCHARLES-HENRI: Oulala je me re-gausse !!
+\bCHARLES-HENRI: Oulala je me re-gausse !!
+\bCHARLES-HENRI: HO HO HO HO HO ! HO HO HO HO HO !
+\bCHARLES-HENRI: HO HO HO HO HO ! HO HO HO HO HO !
+\bPETIT GARÇON: Euh... Maman ? Y'a des monsieurs bizarres qui m'embêtent !
+\bPETIT GARÇON: Euh... Maman ? Y'a des monsieurs bizarres qui m'embêtent !
+\bMIA: Hé. Laissez-le tranquille.
+\bMIA: Hé. Laissez-le tranquille.
+\bPIERRE-LOUIS: Quoi !? Qu'entends-je !?
+\bPIERRE-LOUIS: Quoi !? Qu'entends-je !?
+\bCHARLES-HENRI: Je crois que cette gueuse veut saboter le noble mission de la Fédération Rixa In Majestatem !
+\bCHARLES-HENRI: Je crois que cette gueuse veut saboter le noble mission de la Fédération Rixa In Majestatem !
+\bPIERRE-LOUIS: La Ligue s'est donné pour objectif d'élever le niveau de tout les dresseurs de Kalos ! Et nous ne laisserons personne se mettre en travers de notre chemin !
+\bPIERRE-LOUIS: La Ligue s'est donné pour objectif d'élever le niveau de tout les dresseurs de Kalos ! Et nous ne laisserons personne se mettre en travers de notre chemin !
+\rRAYA: Mia ?
+\rRAYA: Mia ?
+\rRAYA: T'as fini d'installer les capteurs ? Les relevés météorologiques affichent des données incomplètes.
+\rRAYA: T'as fini d'installer les capteurs ? Les relevés météorologiques affichent des données incomplètes.
+\bMIA: C'est ce que j'étais en train de faire, quand je suis tombé sur ces abrutis de la FRIM.
+\bMIA: C'est ce que j'étais en train de faire, quand je suis tombé sur ces abrutis de la FRIM.
+\rRAYA: Encore eux ? Ils peuvent pas s'empêcher de saouler tout le monde, hein...
+\rRAYA: Encore eux ? Ils peuvent pas s'empêcher de saouler tout le monde, hein...
+\rRAYA: On les défonce ?
+\rRAYA: On les défonce ?
+\bMIA: On les défonce !
+\bMIA: On les défonce !
+\bCHARLES-HENRI: Tu entends ça Pierre-Louis !? Ces gueuses penses pouvoir surmonter nos stratégies hors-pair !!
+\bCHARLES-HENRI: Tu entends ça Pierre-Louis !? Ces gueuses penses pouvoir surmonter nos stratégies hors-pair !!
+\rRAYA: Ouais, ouais... c'est ça. Aller, dégainez qu'on en finisse.
+\rRAYA: Ouais, ouais... c'est ça. Aller, dégainez qu'on en finisse.
+\bPIERRE-LOUIS: Saperlotte !! Nous avons été vaincus !!
+\bPIERRE-LOUIS: Saperlotte !! Nous avons été vaincus !!
+\bPIERRE-LOUIS: HA ! La victoire est notre !
+\bPIERRE-LOUIS: HA ! La victoire est notre !
+\rRAYA: Bon. Je sors mon équipe niveau 80.
+\rRAYA: Bon. Je sors mon équipe niveau 80.
+\bCHARLE-HENRI: HA ! VITE, FUYONS !
+\bCHARLE-HENRI: HA ! VITE, FUYONS !
+\bMIA: Ça va, petit ?
+\bMIA: Ça va, petit ?
+\bPETIT GARÇON: Ils ont raisons... Chuis trop nul...
+\bPETIT GARÇON: Ils ont raisons... Chuis trop nul...
+\rRAYA: Hé. On s'en fout de ce qu'ils disent, ok ?
+\rRAYA: Hé. On s'en fout de ce qu'ils disent, ok ?
+\rRAYA: Il y a plein de manières d'apprécier les combats Pokémon, et elles ne consistent pas toutes à jouer des équipes suroptimisées.
+\rRAYA: Il y a plein de manières d'apprécier les combats Pokémon, et elles ne consistent pas toutes à jouer des équipes suroptimisées.
+\rRAYA: Tente des nouvelles choses et amuse-toi ! Crois-moi, tu iras beaucoup plus loin qu'eux comme ça.
+\rRAYA: Tente des nouvelles choses et amuse-toi !  Crois-moi, tu iras beaucoup plus loin qu'eux comme ça.
+\bPETIT GARÇON: M...Merci beaucoup !
+\bPETIT GARÇON: M...Merci beaucoup !
+\bPETIT GARÇON: Tenez. Ils m'ont donné ce Pokémon pour "améliorer mes différents matchups", mais je préfère garder mon équipe.
+\bPETIT GARÇON: Tenez. Ils m'ont donné ce Pokémon pour "améliorer mes différents matchups", mais je préfère garder mon équipe.
+\bPETIT GARÇON: Je pense qu'il sera mieux avec vous.
+\bPETIT GARÇON: Je pense qu'il sera mieux avec vous.
+\rRAYA: Reviens me voir si ces abrutis t'embêtent à nouveau. Amuse-toi bien !
+\rRAYA: Reviens me voir si ces abrutis t'embêtent à nouveau. Amuse-toi bien !
+\bPETITE FILLE: ...Snif
+\bPETITE FILLE: ...Snif
+\bMIA: Bah alors petite, qu'est-ce qui se passe ?
+\bMIA: Bah alors petite, qu'est-ce qui se passe ?
+\bPETITE FILLE: Chuis trop nulle !!
+\bPETITE FILLE: Chuis trop nulle !!
+\bPETITE FILLE: Mes Pokémon m'écoutent pas, et j'perds tout mes combats !!
+\bPETITE FILLE: Mes Pokémon m'écoutent pas, et j'perds tout mes combats !!
+\bPETITE FILLE: J'aurais jamais dû devenir dresseuse...
+\bPETITE FILLE: J'aurais jamais dû devenir dresseuse...
+\bMIA: Dis pas ça. C'est normal de ne pas tout réussir du premier coup.
+\bMIA: Dis pas ça. C'est normal de ne pas tout réussir du premier coup.
+\bMIA: Je me suis lancé en tant que dresseuse en même temps que ma meilleure amie. Au début, elle me battait tout le temps, mais...
+\bMIA: Je me suis lancé en tant que dresseuse en même temps que ma meilleure amie. Au début, elle me battait tout le temps, mais...
+\bMIA: J'ai perséveré.
+\bMIA: J'ai perséveré.
+\bMIA: Je me suis beaucoup entraîné, j'ai appris de mes erreurs, et j'ai beaucoup progressé avec mes Pokémon.
+\bMIA: Je me suis beaucoup entraîné, j'ai appris de mes erreurs, et j'ai beaucoup progressé avec mes Pokémon.
+\bMIA: Ensemble, après des annés d'effort, on a pu collecter les 8 badges d'arène et battre la ligue.
+\bMIA: Ensemble, après des annés d'effort, on a pu collecter les 8 badges d'arène et battre la ligue.
+\bMIA: Ça ne m'a jamais empêché d'apprécier chaque combat !
+\bMIA: Ça ne m'a jamais empêché d'apprécier chaque combat !
+\bMIA: Durant ma vie de dresseuse, j'ai fait des rencontres extraordinaires, vécu des moments magiques, et créé des liens forts avec mes Pokémon.
+\bMIA: Durant ma vie de dresseuse, j'ai fait des rencontres extraordinaires, vécu des moments magiques, et créé des liens forts avec mes Pokémon.
+\bMIA: Ces nuits à la belle étoile, ces victoires décisives, tout ces fous rires, je ne les aurais jamais vécu si j'avais abandonné au début.
+\bMIA: Ces nuits à la belle étoile, ces victoires décisives, tout ces fous rires, je ne les aurais jamais vécu si j'avais abandonné au début.
+\bMIA: Je n'ai pas abandonné.
+\bMIA: Je n'ai pas abandonné.
+\bMIA: Je voulais partir et découvrir le monde, et j'avais promis à ma mère que je lui ramènerai des souvenirs de mes voyages.
+\bMIA: Je voulais partir et découvrir le monde, et j'avais promis à ma mère que je lui ramènerai des souvenirs de mes voyages.
+\bMIA: Je ne voulais pas revenir sans avoir tenu ma promesse, alors j'ai perséveré.
+\bMIA: Je ne voulais pas revenir sans avoir tenu ma promesse, alors j'ai perséveré.
+\bPETITE FILLE: Vous... vous croyez que je dois continuer ?
+\bPETITE FILLE: Vous... vous croyez que je dois continuer ?
+\bMIA: Bien sûr ! La question, c'est plutôt...
+\bMIA: Bien sûr ! La question, c'est plutôt...
+\bMIA: Comment tu peux progresser ?
+\bMIA: Comment tu peux progresser ?
+\bMIA: Tu n'es pas obligée de gagner tout le temps. L'important d'être un peu meilleure à chaque fois.
+\bMIA: Tu n'es pas obligée de gagner tout le temps.  L'important d'être un peu meilleure à chaque fois.
+\bMIA: Si tu tires des leçons après chaque combat, victoire comme défaite, alors tu t'améliorera naturellement !
+\bMIA: Si tu tires des leçons après chaque combat, victoire comme défaite, alors tu t'améliorera naturellement !
+\bMIA: Est-ce que tu aimes ça ?
+\bMIA: Est-ce que tu aimes ça ?
+\bMIA: Si tu aimes sincèrement les combats Pokémon, qu'importe si tu gagnes ou si tu perds !
+\bMIA: Si tu aimes sincèrement les combats Pokémon, qu'importe si tu gagnes ou si tu perds !
+\bMIA: Tes Pokémon sentent tes peurs et tes doutes. Mais si tu t'amuses, ils s'amuseront avec toi !
+\bMIA: Tes Pokémon sentent tes peurs et tes doutes.  Mais si tu t'amuses, ils s'amuseront avec toi !
+\bMIA: Qu'est-ce qui te motive ?
+\bMIA: Qu'est-ce qui te motive ?
+\bMIA: Si tu est dresseuse parce qu'on t'a poussé à l'être, tu ne vas pas apprécier ton aventure.
+\bMIA: Si tu est dresseuse parce qu'on t'a poussé à l'être, tu ne vas pas apprécier ton aventure.
+\bMIA: Il faut que ça vienne de toi. C'est cette raison intérieure qui te poussera à continuer dans les moments difficiles.
+\bMIA: Il faut que ça vienne de toi. C'est cette raison intérieure qui te poussera à continuer dans les moments difficiles.
+\bPETITE FILLE: Mais... qu'est-ce que je peux faire ?
+\bPETITE FILLE: Mais... qu'est-ce que je peux faire ?
+\bMIA: Continue à t'entraîner !
+\bMIA: Continue à t'entraîner !
+\bMIA: Si tu fais ça régulièrement, tu progresseras forcément !
+\bMIA: Si tu fais ça régulièrement, tu progresseras forcément !
+\bMIA: Il faut juste savoir être patient.
+\bMIA: Il faut juste savoir être patient.
+\bMIA: Va t'amuser avec tes Pokémon !
+\bMIA: Va t'amuser avec tes Pokémon !
+\bMIA: Jouez ensembles, allez vous balader, n'importe quoi tant que vous y prenez du plaisir !
+\bMIA: Jouez ensembles, allez vous balader, n'importe quoi tant que vous y prenez du plaisir !
+\bMIA: La vie de dresseur n'a pas besoin dêtre une compétition tout le temps.
+\bMIA: La vie de dresseur n'a pas besoin dêtre une compétition tout le temps.
+\bMIA: Prends du temps pour toi.
+\bMIA: Prends du temps pour toi.
+\bMIA: Prends le temps de te poser des questions et de savoir ce que tu veux.
+\bMIA: Prends le temps de te poser des questions et de savoir ce que tu veux.
+\bMIA: Ce n'est jamais très agréable de douter, mais c'est ce qui te fais avancer.
+\bMIA: Ce n'est jamais très agréable de douter, mais c'est ce qui te fais avancer.
+\bMIA: C'est plus facile quand c'est plus clair dans notre tête.
+\bMIA: C'est plus facile quand c'est plus clair dans notre tête.
+\bPETITE FILLE: Merci... Je crois que ça va mieux.
+\bPETITE FILLE: Merci... Je crois que ça va mieux.
+\bPETITE FILLE: Mes Pokémon et moi, on va pas abandonner !
+\bPETITE FILLE: Mes Pokémon et moi, on va pas abandonner !
+\bPETITE FILLE: Vous... vous pouvez nous aider à nous entraîner ?
+\bPETITE FILLE: Vous... vous pouvez nous aider à nous entraîner ?
+\bMIA: Bien sûr !
+\bMIA: Bien sûr !
+\bMIA: En garde !
+\bMIA: En garde !
+\bPETITE FILLE: C'était... TROP COOL !!
+\bPETITE FILLE: C'était... TROP COOL !! 
+\bPETITE FILLE: C'est décidé ! On va s'entraîner à fond avec mes Pokémon, jusqu'à devenir aussi forts que vous !
+\bPETITE FILLE: C'est décidé ! On va s'entraîner à fond avec mes Pokémon, jusqu'à devenir aussi forts que vous !
+\bMIA: Héhé, j'ai hâte de voir ça.
+\bMIA: Héhé, j'ai hâte de voir ça.
+\b???: Menzi ?
+\b???: Menzi ?
+\bDOMESTIQUE: Vos parents sont rentrés à l'hôtel. Nous devons rentrer.
+\bDOMESTIQUE: Vos parents sont rentrés à l'hôtel.  Nous devons rentrer.
+\bMENZI: Déjà ? Je voulais continuer à m'entraîner avec mes Pokémon...
+\bMENZI: Déjà ? Je voulais continuer à m'entraîner avec mes Pokémon...
+\bDOMESTIQUE: Oh ? Je croyais que vous n'aimiez plus les combats Pokémon.
+\bDOMESTIQUE: Oh ? Je croyais que vous n'aimiez plus les combats Pokémon.
+\bMENZI: Si ! Maintenant, grâce à la dame, j'adore ça !
+\bMENZI: Si ! Maintenant, grâce à la dame, j'adore ça !
+\bMENZI: Je dois continuer à m'entraîner pour pouvoir être aussi forte qu'elle !
+\bMENZI: Je dois continuer à m'entraîner pour pouvoir être aussi forte qu'elle !
+\bDOMESTIQUE: Ça alors, vous m'en voyez ravie !
+\bDOMESTIQUE: Ça alors, vous m'en voyez ravie !
+\bDOMESTIQUE: Tenez. Pour vous remercier d'avoir redonner le sourire à mademoiselle Menzi.
+\bDOMESTIQUE: Tenez. Pour vous remercier d'avoir redonner le sourire à mademoiselle Menzi.
+\bDOMESTIQUE: Nous pourrions proposer à vos parents de vous inscrire dans une école de dresseurs. Il y en a des réputées à Paldea.
+\bDOMESTIQUE: Nous pourrions proposer à vos parents de vous inscrire dans une école de dresseurs. Il y en a des réputées à Paldea.
+\bDOMESTIQUE: Qu'est-ce que vous en dites ?
+\bDOMESTIQUE: Qu'est-ce que vous en dites ?
+\bPETITE FILLE: Oh ! Ça serait trop chouette !
+\bPETITE FILLE: Oh ! Ça serait trop chouette !
+\bDOMESTIQUE: Super ! Allons proposer cela à vos parents.
+\bDOMESTIQUE: Super ! Allons proposer cela à vos parents.
+\bPETIT GARÇON: Simularbre, Rattata, Aspicot, Insolourdo. Je vous promet qu'un jour, nous règnerons sur la ligue Pokémon.
+\bPETIT GARÇON: Simularbre, Rattata, Aspicot, Insolourdo. Je vous promet qu'un jour, nous règnerons sur la ligue Pokémon.
+\bAPPRENTIE: Magikarp-sama ! Comment pouvons- nous égaler votre puissance ?
+\bAPPRENTIE: Magikarp-sama ! Comment pouvons- nous égaler votre puissance ?
+\bAPPRENTI: Comment oses-tu !? La puissance de Magikarp-sama est inégalable !
+\bAPPRENTI: Comment oses-tu !? La puissance de Magikarp-sama est inégalable !
+\f[magikarpsama]...
+\f[magikarpsama]...
+\bAPPRENTIE: Vous... vous le pensez vraiment ?
+\bAPPRENTIE: Vous... vous le pensez vraiment ?
+\bAPPRENTIE: D'accord ! Je continuerai à m'entraîner de toutes mes forces !
+\bAPPRENTIE: D'accord ! Je continuerai à m'entraîner de toutes mes forces !
+\bMIA: Ça a l'air marrant votre jeu ! À moi !
+\bMIA: Ça a l'air marrant votre jeu ! À moi !
+\bMIA: Ohayo gozaimasu Magikarp-sensei !
+\bMIA: Ohayo gozaimasu Magikarp-sensei !
+\bMIA: Vous très très fort, moi très très nulle ! Je suivrais mon nindô pour devenir Hokage !
+\bMIA: Vous très très fort, moi très très nulle ! Je suivrais mon nindô pour devenir Hokage !
+\bMIA: Itadakimasu !
+\bMIA: Itadakimasu !
+\bAPPRENTI: S... sensei...pardonnez-la ! Elle ne sait pas ce qu'elle dit !
+\bAPPRENTI: S... sensei...pardonnez-la ! Elle ne sait pas ce qu'elle dit !
+Affrontez Magikarp-sama ?
+Affrontez Magikarp-sama ?
+\bAPPRENTIE: Ç... ça alors ! Elle a réussi à vaincre Magikarp-sama à 10% de sa puissance !
+\bAPPRENTIE: Ç... ça alors ! Elle a réussi à vaincre Magikarp-sama à 10% de sa puissance !
+\bAPPRENTI: Magikarp-sama ! Vous êtes sûr !?
+\bAPPRENTI: Magikarp-sama ! Vous êtes sûr !?
+\bAPPRENTI: Malgré votre racisme latent, Magikarp- sama reconnaît votre force et vous propose de devenir son apprentie !
+\bAPPRENTI: Malgré votre racisme latent, Magikarp- sama reconnaît votre force et vous propose de devenir son apprentie !
+\bAPPRENTIE: Maître Makikarp ! Merci pour tout ce que vous m'avez apporté !
+\bAPPRENTIE: Maître Makikarp ! Merci pour tout ce que vous m'avez apporté !
+\bAPPRENTI: je ne vous oublierai jamais !
+\bAPPRENTI: je ne vous oublierai jamais !
+\bQuelle force !
+\bQuelle force !
+\bDAN: Yo meuf.
+\bDAN: Yo meuf.
+\bDAN: Tu dégages grave une vibe artistique !
+\bDAN: Tu dégages grave une vibe artistique !
+\bDAN: Tu voudrais pas nous aider pour notre prochain spectacle ?
+\bDAN: Tu voudrais pas nous aider pour notre prochain spectacle ?
+\bMIA: Grave ! Qu'est-ce qui faut faire ?
+\bMIA: Grave ! Qu'est-ce qui faut faire ?
+\bDAN: Ok je te pitch le projet.
+\bDAN: Ok je te pitch le projet.
+\bDAN: Le spectacle s'appelle "Voyage autour du monde"
+\bDAN: Le spectacle s'appelle "Voyage autour du monde"
+\bDAN: On emmène le public à la découverte de différentes régions à travers la danse et la musique.
+\bDAN: On emmène le public à la découverte de différentes régions à travers la danse et la musique.
+\bDAN: J'ai pas mal de musiques qu'on aime bien, mais je ne sais pas à quelle région les attribuer.
+\bDAN: J'ai pas mal de musiques qu'on aime bien, mais je ne sais pas à quelle région les attribuer.
+\bDAN: Par exemple, celle-là, c'est quelle région pour toi ?
+\bDAN: Par exemple, celle-là, c'est quelle région pour toi ?
+\bDAN: Ouais ! Ça matche bien ! Et celle-là ?
+\bDAN: Ouais ! Ça matche bien ! Et celle-là ?
+\bDAN: Grave ! Qu'est-ce que tu penses pour celle-là ?
+\bDAN: Grave ! Qu'est-ce que tu penses pour celle-là ?
+\bDAN: Nan, ça correspond pas à la vibe.
+\bDAN: Nan, ça correspond pas à la vibe.
+\bDAN: T'as le truc ! Tu dirais quoi pour celle-ci ?
+\bDAN: T'as le truc ! Tu dirais quoi pour celle-ci ?
+\bDAN: Ouais ! T'as raison ! Plus qu'une, j'hésite pour celle-là.
+\bDAN: Ouais ! T'as raison ! Plus qu'une, j'hésite pour celle-là.
+\bDAN: Mais... MAIS OUI ! C'EST ÇA !
+\bDAN: Mais... MAIS OUI ! C'EST ÇA !
+\bDAN: Merci beaucoup, meuf, tu nous as grave débloqué !
+\bDAN: Merci beaucoup, meuf, tu nous as grave débloqué !
+\bDAN: Je crois qu'on est prêt pour la répétition finale !
+\bDAN: Je crois qu'on est prêt pour la répétition finale !
+\bDAN: Vous êtes prêts les guys ???
+\bDAN: Vous êtes prêts les guys ???
+\bDAN: Vous êtes prêts pour la répétition finale ???
+\bDAN: Vous êtes prêts pour la répétition finale ???
+\bDAN: Wow ! Tu gères ! Merci meuf !
+\bDAN: Wow ! Tu gères ! Merci meuf !
+\bDAN: Grâce à toi le spectacle sera ouf !
+\bDAN: Grâce à toi le spectacle sera ouf !
+\f[kirlia2]...
+\f[kirlia2]...
+\bDAN: Qu'est-ce qu'il y a, Léo ?
+\bDAN: Qu'est-ce qu'il y a, Léo ?
+\f[kirlia1]...
+\f[kirlia1]...
+\bDAN: Toi aussi, Léa ?
+\bDAN: Toi aussi, Léa ?
+\bDAN: Je vous comprends, mais j'ai besoin de vous pour le spectacle.
+\bDAN: Je vous comprends, mais j'ai besoin de vous pour le spectacle.
+\bDAN: C'est vrai, vous avez raison...
+\bDAN: C'est vrai, vous avez raison...
+\bDAN: Meuf, mes pokémon veulent vivre un vrai voyage à travers le monde...
+\bDAN: Meuf, mes pokémon veulent vivre un vrai voyage à travers le monde...
+\bDAN: Tu voudrais bien en prendre un avec toi ?
+\bDAN: Tu voudrais bien en prendre un avec toi ?
+\bDAN: Cool ! Alors, qui viendra avec toi ?
+\bDAN: Cool ! Alors, qui viendra avec toi ?
+\bDAN: Bon voyage !
+\bDAN: Bon voyage !
+\bSkibidi.
+\bSkibidi.
+\bSkibidi toilet est une oeuvre qui dénonce les travers de nos sociétés capitalistes.
+\bSkibidi toilet est une oeuvre qui dénonce les travers de nos sociétés capitalistes.
+\bÀ travers l'affrontement entre les skibidi et les hommes télé, elle dépeint le combat millénaire entre le chaos et l'ordre. La liberté et la dictature.
+\bÀ travers l'affrontement entre les skibidi et les hommes télé, elle dépeint le combat millénaire entre le chaos et l'ordre. La liberté et la dictature.
+Vous arrêtez d'écouter.
+Vous arrêtez d'écouter.
+\bQuelle élégance !
+\bQuelle élégance !
+\bJ'aime le bruit blanc de l'eau.
+\bJ'aime le bruit blanc de l'eau.
+\bJ'aime me battre.
+\bJ'aime me battre.
+\bELSA-MINA: ...
+\bELSA-MINA: ...
+\bELSA-MINA: Réponds-moi honnêtement: penses-tu que tout le monde puisse être pardonné ?
+\bELSA-MINA: Réponds-moi honnêtement: penses-tu que tout le monde puisse être pardonné ?
+\bMIA: Je penses que oui.
+\bMIA: Je penses que oui.
+\bMIA: Les crimes les plus horribles naissent souvent d'un traumatisme ou du désespoir.
+\bMIA: Les crimes les plus horribles naissent souvent d'un traumatisme ou du désespoir.
+\bMIA: Ça n'excuse pas l'acte, mais ça aide à le comprendre la personne.
+\bMIA: Ça n'excuse pas l'acte, mais ça aide à le comprendre la personne. 
+\bMIA: Ça aide à accepter le passé et se tourner vers l'avenir.
+\bMIA: Ça aide à accepter le passé et se tourner vers l'avenir.
+\bELSA-MINA: J'aimerais te croire...
+\bELSA-MINA: J'aimerais te croire...
+\bMIA: Ça dépend de la personne.
+\bMIA: Ça dépend de la personne.
+\bMIA: Certaines erreurs ne pourront jamais être réparées, mais les personnes qui les ont commisent peuvent toujours changer.
+\bMIA: Certaines erreurs ne pourront jamais être réparées, mais les personnes qui les ont commisent peuvent toujours changer.
+\bMIA: Si elles regrettent sincèrement leurs actes et font ce qu'il faut pour se racheter, alors oui, elles pourront être pardonnées.
+\bMIA: Si elles regrettent sincèrement leurs actes et font ce qu'il faut pour se racheter, alors oui, elles pourront être pardonnées.
+\bMIA: Ça demande juste du temps...
+\bMIA: Ça demande juste du temps...
+\bMIA: Non. Certains actes ne doivent pas être pardonnés.
+\bMIA: Non. Certains actes ne doivent pas être pardonnés.
+\bMIA: Certaines blessures ne partent jamais vraiment.
+\bMIA: Certaines blessures ne partent jamais vraiment.
+\bMIA: Pardonner, ça serait faire comme si ça n'était jamais arrivé. Et certains actes sont trop graves pour qu'on les oublie.
+\bMIA: Pardonner, ça serait faire comme si ça n'était jamais arrivé. Et certains actes sont trop graves pour qu'on les oublie.
+\bELSA-MINA: ...C'est ce que je pensais.
+\bELSA-MINA: ...C'est ce que je pensais.
+\bELSA-MINA: M'accorderais-tu un combat ?
+\bELSA-MINA: M'accorderais-tu un combat ?
+\bELSA-MINA: J'aimerais voir quel genre de dresseuses tu es.
+\bELSA-MINA: J'aimerais voir quel genre de dresseuses tu es.
+\bELSA-MINA: Tu es une dresseuse formidable.
+\bELSA-MINA: Tu es une dresseuse formidable.
+\bELSA-MINA: Tiens, ce Pokémon sera probablement plus heureux avec toi.
+\bELSA-MINA: Tiens, ce Pokémon sera probablement plus heureux avec toi.
+\bGLADIO: Maman. Papa est arrivé.
+\bGLADIO: Maman. Papa est arrivé.
+\bGLADIO: Tu es prête ?
+\bGLADIO: Tu es prête ?
+\bELSA-MINA: ...Oui. Allons-y.
+\bELSA-MINA: ...Oui. Allons-y.
+\f[staryu]...
+\f[staryu]...
+\bMIA: Oh ! Un stari ! Il est trop mimi !
+\bMIA: Oh ! Un stari ! Il est trop mimi !
+\bMIA: C'EST KIKI LA PETITE NÉTOILE !? C'EST KIKI LA PETITE NÉTOILE !?
+\bMIA: C'EST KIKI LA PETITE NÉTOILE !? C'EST KIKI LA PETITE NÉTOILE !?
+\bMIA: OOOOOOOUUUUUI C'EST TOI !!
+\bMIA: OOOOOOOUUUUUI C'EST TOI !!
+\bMIA: Meeeeuuuuh oui t'es KRO FORT !!
+\bMIA: Meeeeuuuuh oui t'es KRO FORT !!
+\bMIA: T'es... kro... fort...
+\bMIA: T'es... kro... fort...
+Vous plongez soudainement dans un profond sommeil...
+Vous plongez soudainement dans un profond sommeil...
+\bMIA: Que... Qu'est-ce que... Pourquoi ?
+\bMIA: Que... Qu'est-ce que... Pourquoi ?
+Stari a trouvé ça très drôle. Il souhaite rejoindre votre équipe.
+Stari a trouvé ça très drôle. Il souhaite rejoindre votre équipe.
+\bMaître magikarp est mon socle !
+\bMaître magikarp est mon socle !
+\bMIA: Toute ma vie, j'ai attendu ce moment. Et maintenant, ça y est. C'est fini.
+\bMIA: Toute ma vie, j'ai attendu ce moment. Et maintenant, ça y est. C'est fini.
+\bMIA: J'ai obtenu tout les badges. J'ai vaincu le conseil 4. J'ai gagné contre la maître de la ligue.
+\bMIA: J'ai obtenu tout les badges. J'ai vaincu le conseil 4. J'ai gagné contre la maître de la ligue.
+\bMIA: J'ai passé des heures à me préparer pour ce combat.
+\bMIA: J'ai passé des heures à me préparer pour ce combat.
+\bMIA: Au final, il était presque... trop simple.
+\bMIA: Au final, il était presque... trop simple.
+\bMIA: Et maintenant, quoi ?
+\bMIA: Et maintenant, quoi ?
+\rRAYA: Comme d'habitude. Je te mets une raclée.
+\rRAYA: Comme d'habitude. Je te mets une raclée.
+\bMIA: Hehe... C'est ce qu'on va voir !
+\bMIA: Hehe... C'est ce qu'on va voir !
+\bMIA: Merci.
+\bMIA: Merci.
+\bJe suis en train de build mon entreprenor mindset.
+\bJe suis en train de build mon entreprenor mindset.
+\bA Girl Boss on her way to build her empire.
+\bA Girl Boss on her way to build her empire.
+\bMaître magikarp, vous avez sauvé ma vie !
+\bMaître magikarp, vous avez sauvé ma vie !
+\bJ'aime. Les. Shorts.
+\bJ'aime. Les. Shorts.
+\bJ'aime les shorts, ça garde mes genoux bien au frais.
+\bJ'aime les shorts, ça garde mes genoux bien au frais.
+\bKEVIN: Partez ! Sinon, il va me retrouver...
+\bKEVIN: Partez ! Sinon, il va me retrouver...
+\bMIA: Vous jouez à cache-cache ?? Trop cool !! Je peux jouer !?
+\bMIA: Vous jouez à cache-cache ?? Trop cool !!  Je peux jouer !?
+\bKEVIN: Chhhhhhhttt ! Arrêtez ! Il va vous entendre !
+\bKEVIN: Chhhhhhhttt ! Arrêtez ! Il va vous entendre !
+\bMIA: Rooooohhhhh, ça vaaaaaaaa... C'est qu'un jeu.
+\bMIA: Rooooohhhhh, ça vaaaaaaaa... C'est qu'un jeu.
+\bKEVIN: Vous ne comprenez pas... S'il me retrouve, il va-
+\bKEVIN: Vous ne comprenez pas... S'il me retrouve, il va-
+\b???: KEVIN !?
+\b???: KEVIN !?
+\bKEVIN: Oh non...
+\bKEVIN: Oh non...
+\b???: Bordel, t'es là ! J'ai besoin ASAP de l'extract SSDE pour la conf call RDI de demain !
+\b???: Bordel, t'es là ! J'ai besoin ASAP de l'extract SSDE pour la conf call RDI de demain !
+\b???: Ces blaireaux de DCMI ont dépassé la deadline post-workshop et ils nous mettent dans la merde pour pour le showback ASSF !
+\b???: Ces blaireaux de DCMI ont dépassé la deadline post-workshop et ils nous mettent dans la merde pour pour le showback ASSF !
+\bKEVIN: Steve... Je suis en VACANCES ! Il faut que tu me FOUTE LA PAIX !!
+\bKEVIN: Steve... Je suis en VACANCES ! Il faut que tu me FOUTE LA PAIX !!
+\bSTEVE: Wow, t'es pas dans les 3C, là. Si on veut +20% sur le KPI 2031, va falloir se bouger, Kev.
+\bSTEVE: Wow, t'es pas dans les 3C, là. Si on veut +20% sur le KPI 2031, va falloir se bouger, Kev.
+\bMIA: Hé ! Il a dit qu'il était en vacances. Va faire des PowerPoint ailleurs.
+\bMIA: Hé ! Il a dit qu'il était en vacances. Va faire des PowerPoint ailleurs.
+\bSTEVE: Alors écoute-moi bien, miss. Tu parles à Steve Stevenson, lead manager CGRI de Nexus Corporation. Dans 5 ans, le CEO, c'est moi.
+\bSTEVE: Alors écoute-moi bien, miss. Tu parles à Steve Stevenson, lead manager CGRI de Nexus Corporation. Dans 5 ans, le CEO, c'est moi.
+\bSTEVE: Donc tu vas te bouger, et me laisser faire mon travail !
+\bSTEVE: Donc tu vas te bouger, et me laisser faire mon travail !
+\bSTEVE: FUUUUUUUUUUUCK !! J'AI PERDU !!
+\bSTEVE: FUUUUUUUUUUUCK !! J'AI PERDU !!
+\bSTEVE: BOOOOOOOOOOOOM !! J'AI GAGNÉ !!
+\bSTEVE: BOOOOOOOOOOOOM !! J'AI GAGNÉ !!
+\bSTEVE: ESPÈCE DE-
+\bSTEVE: ESPÈCE DE-
+\b???: Steve ?
+\b???: Steve ?
+\bSTEVE: Mon... MONSIEUR EINER !!
+\bSTEVE: Mon... MONSIEUR EINER !!
+\bEINER: Te voilà enfin. J'aurais besoin du rapport DRFD pour 18h. C'est possible pour toi ?
+\bEINER: Te voilà enfin. J'aurais besoin du rapport DRFD pour 18h. C'est possible pour toi ?
+\bSTEVE: OUI MONSIEUR !! J'Y VAIS TOUT DE SUITE !!
+\bSTEVE: OUI MONSIEUR !! J'Y VAIS TOUT DE SUITE !!
+\bKEVIN: Le... le rapport que je vous avez envoyé hier ne vous convenais pas ?
+\bKEVIN: Le... le rapport que je vous avez envoyé hier ne vous convenais pas ?
+\bEINER: Oh si, il est très bien. Mais comme ça, tu pourras profiter de tes congés en paix.
+\bEINER: Oh si, il est très bien. Mais comme ça, tu pourras profiter de tes congés en paix.
+\bEINER: Je me charge de reporter son cas à la ligne éthique.
+\bEINER: Je me charge de reporter son cas à la ligne éthique.
+\bKEVIN: Me... Merci monsieur.
+\bKEVIN: Me... Merci monsieur.
+\bEINER: Pas de problèmes. Bonnes vacances Kevin.
+\bEINER: Pas de problèmes. Bonnes vacances Kevin.
+\bKEVIN: Merci de m'avoir défendu tout à l'heure. Tenez, pour le dédomagement.
+\bKEVIN: Merci de m'avoir défendu tout à l'heure.  Tenez, pour le dédomagement.
+\bKEVIN: Bonne journée !
+\bKEVIN: Bonne journée !
+Oui
+Oui
+Non
+Non
+Soigner mon équipe
+Soigner mon équipe
+Liste des Pokémon disponible
+Liste des Pokémon disponible
+J'ai fini !
+J'ai fini !
+Parler de vos progrès
+Parler de vos progrès
+Parler de vos meilleurs souvi
+Parler de vos meilleurs souvi
+Parler de vos motivations
+Parler de vos motivations
+Comment tu peux progresse
+Comment tu peux progresse
+Est-ce que tu aimes ça ?
+Est-ce que tu aimes ça ?
+Qu'est-ce qui te motive ?
+Qu'est-ce qui te motive ?
+Continue à t'entraîner !
+Continue à t'entraîner !
+Va t'amuser avec tes Pokém
+Va t'amuser avec tes Pokém
+Prends du temps pour toi
+Prends du temps pour toi
+Galar
+Galar
+Kalos
+Kalos
+Paldea
+Paldea
+Alola
+Alola
+Kanto
+Kanto
+Unys
+Unys
+Johto
+Johto
+Sinnoh
+Sinnoh
+Hoenn
+Hoenn
+Léo
+Léo
+Léa
+Léa
+Yes
+Yes
+maybe
+maybe
+non
+non
 Tu veux jouer ?
 Tu veux jouer ?

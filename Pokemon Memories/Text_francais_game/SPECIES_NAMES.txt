@@ -54,6 +54,8 @@ Faldizer
 Goldodron
 Elerajah
 Elerajah
+Cristalix
+Cristalix
 Wyrdeer
 Cerbyllin
 Kleavor
@@ -202,8 +204,8 @@ Glimmora
 Floréclat
 Glimmower
 Glimmower
-Tournéclat
-Toutombe
+Greavard
+Greavard
 Houndstone
 Tomberro
 Flamigo

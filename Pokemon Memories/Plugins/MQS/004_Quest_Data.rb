@@ -501,4 +501,61 @@ module QuestModule
     :QuestDescription => "Calm the Mankey",
   }
   
+  # --- QUEST 49 ---
+  QuestOnix = {
+    :ID => "95",
+    :Name => "Trésor Caché",
+    :Stage1 => "Affrontez le Pokémon de cristal",
+    :Location1 => "Grotte, Nord",
+    :StageLabel1 => "1",
+    :QuestDescription => "Un specimen singulier",
+  }
+
+  QuestOnix_en = {
+    :ID => "96",
+    :Name => "Hidden Treasure",
+    :Stage1 => "Face the cristal Pokemon",
+    :Location1 => "Cave, North",
+    :StageLabel1 => "1",
+    :QuestDescription => "A peculiar specimen",
+  }
+
+  # --- QUEST 50 ---
+  QuestSteve0 = {
+    :ID => "97",
+    :Name => "Une grande famille",
+    :Stage1 => "Assistez à l'interview",
+    :Location1 => "Mare, Sud-Est",
+    :StageLabel1 => "1",
+    :QuestDescription => "Une interview passionante",
+  }
+
+  QuestSteve0_en = {
+    :ID => "98",
+    :Name => "A big family",
+    :Stage1 => "Look ath the interview",
+    :Location1 => "Cave, North",
+    :StageLabel1 => "1",
+    :QuestDescription => "A thriling interview",
+  }
+
+  # --- QUEST 51 ---
+  QuestSBC = {
+    :ID => "99",
+    :Name => "Noob",
+    :Stage1 => "Affrontez les membres de la FRIM",
+    :Location1 => "Plage, Sud-Ouest",
+    :StageLabel1 => "1",
+    :QuestDescription => "Diantre, mais qu'il est nul !",
+  }
+
+  QuestSBC_en = {
+    :ID => "100",
+    :Name => "Noob",
+    :Stage1 => "Face the SBC members",
+    :Location1 => "Beach, South-West",
+    :StageLabel1 => "1",
+    :QuestDescription => "Good grief, he’s absolutely hopeless !",
+  }
+
 end

@@ -1197,9 +1197,9 @@ with high beauty
 Lv. up holding
 Lv. up holding
 #{GameData::Item.get(@evolutions[i][v][2]).name} (Male)
-#{GameData::Item.get(@evolutions[i][v][2]).name} (Mâle)
+#{GameData::Item.get(@evolutions[i][v][2]).name} (Male)
 #{GameData::Item.get(@evolutions[i][v][2]).name} (Female)
-#{GameData::Item.get(@evolutions[i][v][2]).name} (Femelle)
+#{GameData::Item.get(@evolutions[i][v][2]).name} (Female)
 #{GameData::Item.get(@evolutions[i][v][2]).name} (during the day)
 #{GameData::Item.get(@evolutions[i][v][2]).name} (during the day)
 #{GameData::Item.get(@evolutions[i][v][2]).name} (at night)
@@ -1444,8 +1444,8 @@ Battle speed changed to {1}
 Vitesse de combat réglée sur {1}
 Battle Speed
 Vitesse de Combat
-x\#{s}
-x\#{s}
+x#{s}
+x#{s}
 Choose the speed for battles.
 Choisissez la vitesse des combats.
 A save file is corrupt, or is incompatible with this game.
@@ -1456,28 +1456,28 @@ The save data was deleted.
 Les données de sauvegarde ont été supprimées.
 The save data could not be deleted.
 Les données de sauvegarde n'ont pas pu être supprimées.
-Save to \#{$player.save_slot}
-Sauvegarder sur le slot #{$player.save\_slot}
+Save to #{$player.save_slot}
+Save to #{$player.save_slot}
 Save to another file
 Sauvegarder sur un autre fichier
 Quit without saving
 Quitter sans sauvegarder
-Are you sure you want to overwrite the save in \#{slot}?
-Êtes-vous sûr de vouloir écraser la sauvegarde du slot \#{slot} ?
+Are you sure you want to overwrite the save in #{slot}?
+Are you sure you want to overwrite the save in #{slot}?
 Are you sure you want to quit without saving?
 Êtes-vous sûr de vouloir quitter sans sauvegarder ?
 Which slot to save in?
 Dans quel slot voulez-vous sauvegarder ?
-\<ac\>\<c3=3050C8,D0D0C8\>(empty)\</c3\>\</ac\>
-\<ac\>\<c3=3050C8,D0D0C8\>(vide)\</c3\>\</ac\>
+<ac><c3=3050C8,D0D0C8>(empty)</c3></ac>
+<ac><c3=3050C8,D0D0C8>(empty)</c3></ac>
 %I:%M%p
 %I:%M%p
-\<ac\>(old save)\</ac\>
-\<ac\>(ancienne sauvegarde)\</ac\>
-Time\<r\>{1}h {2}m<br>
-Temps\<r\>{1}h {2}m<br>
-Time\<r\>{1}m<br>
-Temps\<r\>{1}m<br>
+<ac>(old save)</ac>
+<ac>(old save)</ac>
+Time<r>{1}h {2}m<br>
+Time<r>{1}h {2}m<br>
+Time<r>{1}m<br>
+Time<r>{1}m<br>
 Vous courez soigner vos Pokémon.
 Vous courez soigner vos Pokémon.
 Ouvre la fenêtre Raccourcis clavier, dans laquelle vous pouvez choisir les touches du clavier à utiliser pour chaque commande.
@@ -1557,9 +1557,9 @@ Please answer the question.
 Message received
 Message received
 <icon=emojiHappy>
-<icon=emojiHappy> 
+<icon=emojiHappy>
 <icon=emojiAngry>
-<icon=emojiAngry> 
+<icon=emojiAngry>
 Very good
 Very good
 There is no time for jokes
@@ -1575,7 +1575,7 @@ Oh no not that
 I wish to stay.
 I wish to stay.
 I meant to send you that Pikachu picture <icon=emojiPokeball>
-I meant to send you that Pikachu picture <icon=emojiPokeball> 
+I meant to send you that Pikachu picture <icon=emojiPokeball>
 That's all for now
 That's all for now
 RAYOOOOOOUUUUUUU
@@ -1597,11 +1597,11 @@ Non.
 Oui. Tu pues déjà de toute façon.
 Oui. Tu pues déjà de toute façon.
 <icon=emojiSad>
-<icon=emojiSad> 
+<icon=emojiSad>
 Je vais pleurer.
 Je vais pleurer.
 <icon=emojiThumbsUp>
-<icon=emojiThumbsUp> 
+<icon=emojiThumbsUp>
 Hey, la réunion avec le comité de direction est fixée au lundi 21.
 Hey, la réunion avec le comité de direction est fixée au lundi 21.
 Tu penses que ton rapport climat/biodiv sera prêt d'ici là ?
@@ -1685,7 +1685,7 @@ Pas de High Scores
 Score
 Score
 Difficulty
-Difficulty
+Difficulté
 Hiscores
 Hiscores
 Game Type
@@ -1745,7 +1745,7 @@ The move taught by a TM/HM/TR, or a Z-Move linked to a Z-Crystal.
 Alternate description of this item while it's being held by a Pokémon.
 Alternate description of this item while it's being held by a Pokémon.
 A move ID followed by any number of species ID's.
-A move ID followed by any number of species ID's. 
+A move ID followed by any number of species ID's.
 {1} is a Z-Crystal, but missing a Z-Move in the 'Move' field.<<n>>{2}
 {1} is a Z-Crystal, but missing a Z-Move in the 'Move' field.<<n>>{2}
 {1} is a Z-Crystal, but the 'ZCombo' field is missing a move or a species.<<n>>{2}
@@ -2546,11 +2546,275 @@ Choose AI personality:
 Choose AI personality:
 {1} personality activated!
 {1} personality activated!
-Difficulty
-Difficulté
-Choose your difficulty setting.
-Choisissez votre niveau de difficulté.
-Normal
-Normal
+Gardevoir
+Gardevoir
+Donphan
+Donphan
+eau
+eau
+Bzzt! Faux!
+Bzzt! Faux!
+roche
+roche
+Correcte!
+Correcte!
+insecte
+insecte
+Question!
+Question!
+Quel type à le plus de faiblesses ?
+Quel type à le plus de faiblesses ?
+Carchacrok
+Carchacrok
+Gallame
+Gallame
+Miascarade
+Miascarade
+Quel est le Pokémon le plus rapide ?
+Quel est le Pokémon le plus rapide ?
+Motorby
+Motorby
+Winscor
+Winscor
+Kickenham
+Kickenham
+Quelle est la plus grande ville de Galar ?
+Quelle est la plus grande ville de Galar ?
+Graphics/UI/Controls help/help_usekey_en
+Graphics/UI/Controls help/help_usekey_en
+Graphics/UI/Controls help/help_actionkey_en
+Graphics/UI/Controls help/help_actionkey_en
+Allows you to exit or cancel a choice. While moving, hold this key down to walk.
+Allows you to exit or cancel a choice. While moving, hold this key down to walk.
+RAY-RAAAAAAAAAAAY
+RAY-RAAAAAAAAAAAY
+I HAVE A QUESTION!!!
+I HAVE A QUESTION!!!
+Not now, I'm working.
+Not now, I'm working.
+PLS IT'S URGENT!!
+PLS IT'S URGENT!!
+ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER
+ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER ANSWER
+Would you still love me if I was a Grimer?
+Would you still love me if I was a Grimer?
+No.
+No.
+Yes. You already stink anyway.
+Yes. You already stink anyway.
+I'm gonna cry.
+I'm gonna cry.
+Hey, the board meeting is set for Monday the 21st.
+Hey, the board meeting is set for Monday the 21st.
+Do you think your climate/biodiversity report will be ready by then?
+Do you think your climate/biodiversity report will be ready by then?
+Yes. It should be fine.
+Yes. It should be fine.
+Great, thanks. Send it over once you're done.
+Great, thanks. Send it over once you're done.
+Zake?
+Zake?
+Yes?
+Yes?
+Do you really think you can convince them?
+Do you really think you can convince them?
+I hope so.
+I hope so.
+Normal sprites
+Normal sprites
+Dynamax sprites
+Dynamax sprites
+SHOW_DYNAMAX_SIZE is set to 'false', so no Dynamax metrics need to be set.
+SHOW_DYNAMAX_SIZE is set to 'false', so no Dynamax metrics need to be set.
+Are you sure you want to reposition all Dynamax sprites?
+Are you sure you want to reposition all Dynamax sprites?
+Half back sprites (Gen 4 style)
+Half back sprites (Gen 4 style)
+Full back sprites (Gen 5 style)
+Full back sprites (Gen 5 style)
+What style of back sprites are you using?
+What style of back sprites are you using?
+Repositioning all Dynamax sprites. Please wait.
+Repositioning all Dynamax sprites. Please wait.
+Toggle Dynamax
+Toggle Dynamax
+Toggles the availability of Dynamax functionality.
+Toggles the availability of Dynamax functionality.
+Dynamax {1}.
+Dynamax {1}.
+Determines which side Dynamax is disabled for.
+Determines which side Dynamax is disabled for.
+Choose a side to disable Dynamax for.
+Choose a side to disable Dynamax for.
+Dynamax settings...
+Dynamax settings...
+Edit Dynamax availability and Dynamax metrics.
+Edit Dynamax availability and Dynamax metrics.
+Dynamax usable on every map [{1}]
+Dynamax usable on every map [{1}]
+Dynamax usable in wild battles [{1}]
+Dynamax usable in wild battles [{1}]
+Edit Dynamax metrics
+Edit Dynamax metrics
+Auto-set Dynamax metrics
+Auto-set Dynamax metrics
+Dynamax is now usable on every map.
+Dynamax is now usable on every map.
+Dynamax is now only usable on maps with the 'PowerSpot' flag.
+Dynamax is now only usable on maps with the 'PowerSpot' flag.
+Dynamax is now also usable in wild battles.
+Dynamax is now also usable in wild battles.
+Dynamax is now only usable in trainer battles.
+Dynamax is now only usable in trainer battles.
+Dynamax...
+Dynamax...
+Eligible: {1}<<n>>Dynamax Level: {2}<<n>>G-Max Factor: {3}<<n>>Dynamaxed: {4}
+Eligible: {1}<<n>>Dynamax Level: {2}<<n>>G-Max Factor: {3}<<n>>Dynamaxed: {4}
+Set Dynamax Level
+Set Dynamax Level
+Set G-Max Factor
+Set G-Max Factor
+Set Dynamax
+Set Dynamax
+{1} belongs to a species or form that cannot currently use Dynamax.<<n>>Eligibility cannot be changed.
+{1} belongs to a species or form that cannot currently use Dynamax.<<n>>Eligibility cannot be changed.
+{1} is no longer able to use Dynamax.
+{1} is no longer able to use Dynamax.
+{1} is now able to use Dynamax.
+{1} is now able to use Dynamax.
+Set {1}'s Dynamax level (max. 10).
+Set {1}'s Dynamax level (max. 10).
+Can't edit Dynamax values on that Pokémon.
+Can't edit Dynamax values on that Pokémon.
+Gigantamax factor was removed from {1}.
+Gigantamax factor was removed from {1}.
+Gigantamax factor was given to {1}.
+Gigantamax factor was given to {1}.
+{1} doesn't have a Gigantamax form.<<n>>Give it Gigantamax factor anyway?
+{1} doesn't have a Gigantamax form.<<n>>Give it Gigantamax factor anyway?
+{1} is no longer Dynamaxed.
+{1} is no longer Dynamaxed.
+{1} is now Dynamaxed.
+{1} is now Dynamaxed.
+All Dynamax settings restored to default.
+All Dynamax settings restored to default.
+Whether each trainer is allowed to Dynamax.
+Whether each trainer is allowed to Dynamax.
+Choose trainer to toggle whether they can Dynamax.
+Choose trainer to toggle whether they can Dynamax.
+Dynamax values
+Dynamax values
+{1} Dynamax <<[>>Lvl: {2}<<]>> <<[>>G-Max: {3}<<]>><<n>>{4} currently Dynamaxed.
+{1} Dynamax <<[>>Lvl: {2}<<]>> <<[>>G-Max: {3}<<]>><<n>>{4} currently Dynamaxed.
+Set Dynamax Lvl
+Set Dynamax Lvl
+Set Dynamax state
+Set Dynamax state
+No Dynamax
+No Dynamax
+If set to true, the trainer will never Dynamax this Pokémon.
+If set to true, the trainer will never Dynamax this Pokémon.
+Dynamax Lv
+Dynamax Lv
+Dynamax level of the Pokémon (0-10).
+Dynamax level of the Pokémon (0-10).
+Gigantamax
+Gigantamax
+If set to true, the Pokémon will have G-Max Factor.
+If set to true, the Pokémon will have G-Max Factor.
+All sprites
+All sprites
+Gigantamax sprites
+Gigantamax sprites
+Sprites by generation...
+Sprites by generation...
+Which sprites do you want to edit?
+Which sprites do you want to edit?
+Select a generation.
+Select a generation.
+Dynamax Lv.
+Dynamax Lv.
+{1}'s Dynamax level was increased to 10!
+{1}'s Dynamax level was increased to 10!
+{1}'s Dynamax level was increased by 1!
+{1}'s Dynamax level was increased by 1!
+{1} lost its Gigantamax energy.
+{1} lost its Gigantamax energy.
+{1} is now bursting with Gigantamax energy!
+{1} is now bursting with Gigantamax energy!
+The {1} fully recharged {2}'s {3}!<<n>>{2} can use Dynamax again!
+The {1} fully recharged {2}'s {3}!<<n>>{2} can use Dynamax again!
+{1}'s Dynamax energy faded!<<n>>It may now be captured!
+{1}'s Dynamax energy faded!<<n>>It may now be captured!
+Dynamax Band
+Dynamax Band
+{1} surrounded itself in {2} energy!
+{1} surrounded itself in {2} energy!
+{1} recalled {2}!
+{1} recalled {2}!
+{1}'s ball surges with {2} energy!
+{1}'s ball surges with {2} energy!
+The sharp steel bit into {1}!
+The sharp steel bit into {1}!
+{1} is hurt by {2}'s ferocious beating!
+{1} is hurt by {2}'s ferocious beating!
+{1} is burning up within {2}'s flames!
+{1} is burning up within {2}'s flames!
+{1} is hurt by {2}'s vortex!
+{1} is hurt by {2}'s vortex!
+{1} is hurt by the rocks thrown out by {2}!
+{1} is hurt by the rocks thrown out by {2}!
+{1} was released from {2}'s beating!
+{1} was released from {2}'s beating!
+{1} was released from {2}'s flames!
+{1} was released from {2}'s flames!
+{1} was released from {2}'s vortex!
+{1} was released from {2}'s vortex!
+Rocks stopped being thrown out by {1} on {2}!
+Rocks stopped being thrown out by {1} on {2}!
+{1} became drowsy!
+{1} became drowsy!
+{1} got trapped with vines!
+{1} got trapped with vines!
+{1} were surrounded by fire!
+{1} were surrounded by fire!
+{1} got caught in a vortex of water!
+{1} got caught in a vortex of water!
+{1} became surrounded by rocks!
+{1} became surrounded by rocks!
+Sharp-pointed pieces of steel started floating around {1}!
+Sharp-pointed pieces of steel started floating around {1}!
+{1} became stronger against physical and special moves!
+{1} became stronger against physical and special moves!
+{1} became trapped in the watery vortex!
+{1} became trapped in the watery vortex!
+{1}'s PP was reduced!
+{1}'s PP was reduced!
 Hard
 Difficile
+Choose your difficulty setting.
+Choisissez votre niveau de difficulté.
+Level {1} for {2} is not a valid level as it goes {3}. The level has been reset to {4}
+Level {1} for {2} is not a valid level as it goes {3}. The level has been reset to {4}
+{1} got a reduced {2} Exp. Points!
+{1} got a reduced {2} Exp. Points!
+{1} refuses to eat the {2}.
+{1} refuses to eat the {2}.
+{1} gained {2} level(s) from {3} Rare Candies!
+{1} gained {2} level(s) from {3} Rare Candies!
+Current Lvl Cap: {1}
+Current Lvl Cap: {1}
+D: Auto Heal
+D: Auto Heal
+Item Pickup
+Item Pickup
+Default
+Default
+Instant
+Instant
+Choose whether a message should appear when picking up items.
+Choose whether a message should appear when picking up items.
+Berry Harvest
+Berry Harvest
+Choose whether a message should appear when harvesting berries.
+Choose whether a message should appear when harvesting berries.

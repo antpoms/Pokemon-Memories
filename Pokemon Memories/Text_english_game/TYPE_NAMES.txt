@@ -2,5 +2,7 @@
 # translate every second line of this file.
 #-------------------------------
 [TYPE_NAMES]
+Shadow
+Shadow
 Stellar
 Stellar

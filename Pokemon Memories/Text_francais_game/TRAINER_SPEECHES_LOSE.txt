@@ -64,6 +64,8 @@ Wow ! Quel flow !
 Wow ! Quel flow !
 Merci.
 Merci.
+Félicitations ! Nous avons une gagnante !
+Félicitations ! Nous avons une gagnante !
 Fuck, j'ai fail le training.
 Fuck, j'ai fail le training.
 Pas mal.
@@ -120,3 +122,11 @@ On fait 40/60 ?
 On fait 40/60 ?
 T'en as pas marre de gagner ?
 T'en as pas marre de gagner ?
+Impressionant !
+Impressionant !
+Finalement, tu seras ma première défaite.
+Finalement, tu seras ma première défaite.
+Quelle force !
+Quelle force !
+Diantre ! Nous avons perdu !
+Diantre ! Nous avons perdu !

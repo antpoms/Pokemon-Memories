@@ -1,0 +1,12 @@
+﻿# To localize this text for a particular language, please
+# translate every second line of this file.
+#-------------------------------
+[Map078]
+???: Les derniers rapports montrent l'apparition de nouveaux phénomènes biologiques étranges.
+???: Les derniers rapports montrent l'apparition de nouveaux phénomènes biologiques étranges.
+???: Des Pokémon avec des formes alternatives temporaires ont été obervés sous ces mêmes formes à l'état sauvage.
+???: Des Pokémon avec des formes alternatives temporaires ont été obervés sous ces mêmes formes à l'état sauvage.
+???: La Méga-évolution et le Dynamax soulèvent maintenant encore plus de questions au sein de la communauté scientifique.
+???: La Méga-évolution et le Dynamax soulèvent maintenant encore plus de questions au sein de la communauté scientifique.
+???: Est-ce une sélection naturelle accélerée ? L'oeuvre d'un Pokémon légendaire ? Une expérience qui a mal tourné ?
+???: Est-ce une sélection naturelle accélerée ?  L'oeuvre d'un Pokémon légendaire ? Une expérience qui a mal tourné ?

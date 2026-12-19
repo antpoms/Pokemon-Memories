@@ -1510,7 +1510,7 @@ Habitat = Grassland
 Category = Frill
 Pokedex = Flittle’s toes levitate about half an inch above the ground because of the psychic power emitted from the frills on the Pokémon’s belly.
 Generation = 9
-Evolutions = ESPATHRA,Level,35
+Evolutions = ESPATHRA,Level,26
 #-------------------------------
 [ESPATHRA]
 Name = Espathra

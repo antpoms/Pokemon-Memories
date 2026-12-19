@@ -178,7 +178,8 @@ class Battle::Scene
   #-----------------------------------------------------------------------------
   def pbCommandMenu(idxBattler, firstAction)
     bagCommand = _INTL("Bag")
-    shadowTrainer = (GameData::Type.exists?(:SHADOW) && @battle.trainerBattle?)
+    # shadowTrainer = (GameData::Type.exists?(:SHADOW) && @battle.trainerBattle?)
+    shadowTrainer = false
     runCommand = (shadowTrainer) ? _INTL("Call") : (firstAction) ? _INTL("Run") : _INTL("Cancel")
     hasCheer = defined?(@battle.cheerMode) && @battle.cheerMode
     if hasCheer

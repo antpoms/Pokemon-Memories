@@ -15,7 +15,7 @@
 \bSTEVE: Bien sûr que non.
 \bSTEVE: Bien sûr que non.
 \bSTEVE: Je viens de vous dire que j'étais lead manager CGRI, et ce service dépend clairement du CTO DRRD.
-\bSTEVE: Je viens de vous dire que j'étais lead manager CGRI, et ce service dépend clairement du CTO DRRD. 
+\bSTEVE: Je viens de vous dire que j'étais lead manager CGRI, et ce service dépend clairement du CTO DRRD.
 \bSTEVE: Vous connaissez pas l'organigramme ? C'est qui votre manager ?
 \bSTEVE: Vous connaissez pas l'organigramme ? C'est qui votre manager ?
 \bMIA: Je vais le frapper.
@@ -76,10 +76,6 @@ Le potentiel de vos Pokémon a été maximisé.
 \bSORTEZ D'ICI IMMËDIATEMMENT !
 \bMAIS SORTEZ EUH
 \bMAIS SORTEZ EUH
-\bALERTE ! INTRUS ! ALERTE ! INTRUS !
-\bALERTE ! INTRUS ! ALERTE ! INTRUS ! 
-\bALERTE ! ALERTE !
-\bALERTE ! ALERTE !
 Oui
 Oui
 Non
